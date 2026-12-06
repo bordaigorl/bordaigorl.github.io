@@ -1,29 +1,24 @@
-function resizeHeader() {
-  var $header = $("header"),
-      y = $header.offset().top + $header.outerHeight(false);
-  y = Math.floor(y);
-  $("#homedrawing").css("top", y + "px");
-}
-$(window).resize(resizeHeader);
-resizeHeader();
-
-
-
-function parse_query_string() {
-  var param = {}, q = window.location.search.split(/[?&]/);
-  for(var i in q){
-    if(q[i] != ""){
-      var p = q[i].split("=");
-      param[p[0]] = (p[1] || true);
-    }
+// Position the drawing below the header and load the π-calculus animation.
+(function() {
+  function resizeHeader() {
+    var header = document.querySelector("header");
+    var drawing = document.getElementById("homedrawing");
+    if (!header || !drawing) return;
+    var rect = header.getBoundingClientRect();
+    var y = Math.floor(rect.top + window.scrollY + header.offsetHeight);
+    drawing.style.top = y + "px";
   }
-  return param;
-}
+  window.addEventListener("resize", resizeHeader);
+  resizeHeader();
 
-var param = parse_query_string();
-
-if((!param["static"]) && screen.width >= 666){
-  document.write('<script src="lib/d3.min.js"></script>');
-  document.write('<script src="js/showoff.min.js"></script>');
-}
-
+  var isStatic = new URLSearchParams(window.location.search).has("static");
+  if (!isStatic && window.matchMedia("(min-width: 666px)").matches) {
+    // async = false keeps execution order: d3 first, then the animation.
+    ["/lib/d3.min.js", "/js/showoff.min.js"].forEach(function(src) {
+      var s = document.createElement("script");
+      s.src = src;
+      s.async = false;
+      document.body.appendChild(s);
+    });
+  }
+})();

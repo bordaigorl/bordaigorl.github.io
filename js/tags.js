@@ -1,67 +1,82 @@
+// Tag filter for the blog and publications lists.
+// Selecting tags (or visiting /blog/#tag) shows only entries having all of them.
+// If the page has a #filter-text box, entries must also contain every typed word
+// (in their visible text or their data-search attribute).
+(function() {
+  function tagLinks() { return document.querySelectorAll("ul.tags li a"); }
+  function textBox() { return document.getElementById("filter-text"); }
 
-function select_tag() {
-  var query = window.location.hash.slice(1);
-  if(query) {
-    $("ul.tags li a").each(function(index, el) {
-      var $tag = $(el);
-      if($tag.text() === query){
-        $tag.addClass('active');
-        filter_tags();
-        return false;
-      }
-    });
-  } else {
-    clear_filters();
+  // Lowercase, strip accents and apostrophes: "godel" matches "Gödel",
+  // "dosualdo" matches "D'Osualdo".
+  function fold(s) {
+    return s.normalize("NFD").replace(/[̀-ͯ'’]/g, "").toLowerCase();
   }
-}
-function clear_filters() {
-  $("ul.tags li a").removeClass('active');
-  filter_tags();
-}
 
-function filter_tags() {
-    var sel_tags = [];
-    var tot = 0;
-    $("#no-matches").hide();
-    $("ul.tags li a").each(function(index, el) {
-      var $tag = $(el);
-      if($tag.hasClass('active')){
-        sel_tags.push($tag.text());
-      }
+  function filterTags() {
+    var selected = [];
+    tagLinks().forEach(function(a) {
+      if (a.classList.contains("active")) selected.push(a.textContent.trim());
     });
-    if(sel_tags.length > 0){
-      $(".clear-filters").show();
-    } else {
-      $(".clear-filters").hide();
-    }
-    $(".post-list li").each(function(index, el) {
-      var $post = $(el);
-      var tags = $post.find('.tag-list').text().trim().split(', ');
-      var matches = 0;
-      for(var i in sel_tags){
-        if(tags.indexOf(sel_tags[i]) >= 0) {
-          matches++;
-        }
-      }
-      if(matches == sel_tags.length){
-        $post.fadeIn();
-        tot++;
-      } else {
-        $post.fadeOut();
-      }
-
+    var box = textBox();
+    var terms = box ? fold(box.value).split(/\s+/).filter(Boolean) : [];
+    document.querySelectorAll(".clear-filters").forEach(function(el) {
+      el.style.display = selected.length + terms.length > 0 ? "" : "none";
     });
-    if(tot === 0) {
-      $("#no-matches").fadeIn();
-    }
-}
-$(window).on('hashchange', select_tag);
-$(select_tag);
-$('ul.tags').click(function(event) {
-  event.preventDefault();
-  var $tag = $(event.target);
-  $tag.toggleClass('active');
-  filter_tags();
-});
+    var shown = 0;
+    document.querySelectorAll(".post-list > li").forEach(function(li) {
+      var list = li.querySelector(".tag-list");
+      var tags = list ? list.textContent.trim().split(/\s*,\s*/) : [];
+      var match = selected.every(function(t) { return tags.indexOf(t) >= 0; });
+      if (match && terms.length) {
+        var hay = fold(li.textContent + " " + (li.dataset.search || ""));
+        match = terms.every(function(t) { return hay.indexOf(t) >= 0; });
+      }
+      li.style.display = match ? "" : "none";
+      if (match) shown++;
+    });
+    var none = document.getElementById("no-matches");
+    if (none) none.style.display = shown === 0 ? "" : "none";
+  }
 
-$(".clear-filters").click(clear_filters);
+  function clearFilters(e) {
+    if (e) e.preventDefault();
+    tagLinks().forEach(function(a) { a.classList.remove("active"); });
+    var box = textBox();
+    if (box) box.value = "";
+    filterTags();
+  }
+
+  function selectTagFromHash() {
+    var query = decodeURIComponent(window.location.hash.slice(1));
+    if (!query) { clearFilters(); return; }
+    tagLinks().forEach(function(a) {
+      if (a.textContent.trim() === query) a.classList.add("active");
+    });
+    filterTags();
+  }
+
+  function init() {
+    document.querySelectorAll("ul.tags").forEach(function(ul) {
+      ul.addEventListener("click", function(e) {
+        var a = e.target.closest("a");
+        if (!a) return;
+        e.preventDefault();
+        a.classList.toggle("active");
+        filterTags();
+      });
+    });
+    document.querySelectorAll(".clear-filters").forEach(function(el) {
+      el.addEventListener("click", clearFilters);
+    });
+    var box = textBox();
+    if (box) box.addEventListener("input", filterTags);
+    window.addEventListener("hashchange", selectTagFromHash);
+    selectTagFromHash();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

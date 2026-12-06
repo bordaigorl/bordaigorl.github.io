@@ -1,720 +1,591 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Emanuele D&apos;Osualdo</title>
-    <description>My research, projects and blog</description>
-    <link>http://emanueledosualdo.com/</link>
-    <atom:link href="http://emanueledosualdo.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Mon, 01 Jun 2026 14:14:27 +0100</pubDate>
-    <lastBuildDate>Mon, 01 Jun 2026 14:14:27 +0100</lastBuildDate>
-    <generator>Jekyll v4.4.1</generator>
-    
-      <item>
-        <title>Inaugural Lecture</title>
-        <description>
-&lt;p&gt;&lt;img src=&quot;/images/posts/2025-04-30-inaugural-lecture/title-slide.png&quot; class=&quot;framed fitting&quot; /&gt;&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://emanueledosualdo.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://emanueledosualdo.com/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-06T01:48:11+01:00</updated><id>https://emanueledosualdo.com/feed.xml</id><title type="html">Emanuele D’Osualdo</title><subtitle>Emanuele D&apos;Osualdo, Tenure-Track Professor of Formal Methods for Software Engineering at the University of Konstanz: research, publications, software and blog.</subtitle><author><name>emados</name></author><entry><title type="html">Inaugural Lecture</title><link href="https://emanueledosualdo.com/blog/2025/inaugural-lecture.html" rel="alternate" type="text/html" title="Inaugural Lecture" /><published>2025-04-30T00:00:00+02:00</published><updated>2025-04-30T00:00:00+02:00</updated><id>https://emanueledosualdo.com/blog/2025/inaugural-lecture</id><content type="html" xml:base="https://emanueledosualdo.com/blog/2025/inaugural-lecture.html"><![CDATA[<p><img src="/images/posts/2025-04-30-inaugural-lecture/title-slide.png" class="framed fitting" /></p>
 
-&lt;p&gt;Finally,
+<p>Finally,
 after a year at Uni Konstanz,
-I gave my &lt;a href=&quot;https://streaming.uni-konstanz.de/index.php?id=164108&quot;&gt;Inaugural Lecture&lt;/a&gt;
-as a new Tenure-track Professor
-of the &lt;a href=&quot;https://www.informatik.uni-konstanz.de/fachbereich/personen/professorinnen-und-professoren/&quot;&gt;Department of Information and Computer Science&lt;/a&gt;.&lt;/p&gt;
+I gave my <a href="https://streaming.uni-konstanz.de/index.php?id=164108">Inaugural Lecture</a>
+as a new Tenure-Track Professor
+of the <a href="https://www.informatik.uni-konstanz.de/fachbereich/personen/professorinnen-und-professoren/">Department of Computer and Information Science</a>.</p>
 
-&lt;p&gt;If you missed it and would like to see a recording of the presentation,
-it is available at the link below.&lt;/p&gt;
+<p>If you missed it and would like to see a recording of the presentation,
+it is available at the link below.</p>
 
-&lt;div class=&quot;wide-image&quot;&gt;&lt;a class=&quot;plain&quot; href=&quot;https://streaming.uni-konstanz.de/index.php?id=164108&quot;&gt;
-    &lt;img src=&quot;/images/posts/2025-04-30-inaugural-lecture/vibe.jpg&quot; class=&quot;framed fitting&quot; /&gt;&lt;/a&gt;
-    &lt;div class=&quot;credits&quot;&gt;
+<div class="wide-image"><a class="plain" href="https://streaming.uni-konstanz.de/index.php?id=164108">
+    <img src="/images/posts/2025-04-30-inaugural-lecture/vibe.jpg" class="framed fitting" /></a>
+    <div class="credits">
      Credits: Michele De Marchi
-    &lt;/div&gt;
-  &lt;/div&gt;
-&lt;p class=&quot;centered&quot;&gt;&lt;a href=&quot;https://streaming.uni-konstanz.de/index.php?id=164108&quot; class=&quot;button primary&quot;&gt;&lt;i class=&quot;fa-solid fa-film&quot;&gt;&lt;/i&gt; Presentation Recording&lt;/a&gt;&lt;/p&gt;
+    </div>
+  </div>
+<p class="centered"><a href="https://streaming.uni-konstanz.de/index.php?id=164108" class="button primary"><i class="fa-solid fa-film"></i> Presentation Recording</a></p>
 
-&lt;p&gt;The lecture has been an awesome opportunity to share my enthusiasm for my research topic, and to say thank you to everybody who helped me in my
-path to here.&lt;/p&gt;
+<p>The lecture has been an awesome opportunity to share my enthusiasm for my research topic, and to say thank you to everybody who helped me in my
+path to here.</p>]]></content><author><name>Emanuele D&apos;Osualdo</name><email>emanuele.dosualdo@gmail.com</email></author><category term="konstanz" /><summary type="html"><![CDATA[Logic, Types, and the Quest for Bug-Free Software]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://emanueledosualdo.com/images/logo.png" /><media:content medium="image" url="https://emanueledosualdo.com/images/logo.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">I will be at POPL’23!</title><link href="https://emanueledosualdo.com/blog/2022/popl.html" rel="alternate" type="text/html" title="I will be at POPL’23!" /><published>2022-12-20T00:00:00+01:00</published><updated>2022-12-20T00:00:00+01:00</updated><id>https://emanueledosualdo.com/blog/2022/popl</id><content type="html" xml:base="https://emanueledosualdo.com/blog/2022/popl.html"><![CDATA[<p>I will be attending the <a href="https://popl23.sigplan.org/">50th POPL</a> which this year is in Boston, like the very first POPL.
+I am an author of two of the accepted papers.</p>
 
-</description>
-        <pubDate>Wed, 30 Apr 2025 00:00:00 +0100</pubDate>
-        <link>http://emanueledosualdo.com/blog/2025/inaugural-lecture.html</link>
-        <guid isPermaLink="true">http://emanueledosualdo.com/blog/2025/inaugural-lecture.html</guid>
-        
-        <category>konstanz</category>
-        
-        
-      </item>
+<p>I will be presenting the first paper, written with Azalea Raad and Viktor Vafeiadis,
+which is on a proof technique to prove durable linearizability for advanced fine-grained persistent data structures.</p>
+
+<div class="paper-card" id="popl2022">
     
-      <item>
-        <title>I will be at POPL&apos;23!</title>
-        <description>&lt;p&gt;I will be attending the &lt;a href=&quot;https://popl23.sigplan.org/&quot;&gt;50th POPL&lt;/a&gt; which this year is in Boston, like the very first POPL.
-I am an author of two of the accepted papers.&lt;/p&gt;
-
-&lt;p&gt;I will be presenting the first paper, written with Azalea Raad and Viktor Vafeiadis,
-which is on a proof technique to prove durable linearizability for advanced fine-grained persistent data structures.&lt;/p&gt;
-
-&lt;div class=&quot;paper-card&quot; id=&quot;popl2022&quot;&gt;
+      <div class="links">
+        
+        
+        
+        
+        
+        <a href="https://arxiv.org/abs/2211.07631" class="button"><i class="fa-solid fa-file-lines"></i>ArXiv</a>
+        
+        
+        <a href="https://arxiv.org/pdf/2211.07631.pdf" class="button primary"><i class="fa-solid fa-download"></i>Pdf</a>
+        
+        
+      </div>
     
-      &lt;div class=&quot;links&quot;&gt;
+      <div class="venue">
+        <span class="venue">POPL</span>
+        <span class="year">2023</span>
+      </div>
+      <div class="title">
+        <a href="/research/papers/2022/durable-linearizability.html">The Path to Durable Linearizability</a>
+      </div>
+      <ul class="authors">
+      
         
         
+          <li class="author me">E. D'Osualdo</li>
+        
+      
         
         
+          <li class="author">
+            <a href="https://www.soundandcomplete.org/" title="Azalea Raad">A. Raad</a>
+          </li>
         
-        &lt;a href=&quot;http://arxiv.org/abs/2211.07631&quot; class=&quot;button&quot;&gt;&lt;i class=&quot;fa-solid fa-file-lines&quot;&gt;&lt;/i&gt;ArXiv&lt;/a&gt;
+      
         
         
-        &lt;a href=&quot;https://arxiv.org/pdf/2211.07631.pdf&quot; class=&quot;button primary&quot;&gt;&lt;i class=&quot;fa-solid fa-download&quot;&gt;&lt;/i&gt;Pdf&lt;/a&gt;
+          <li class="author">
+            <a href="https://people.mpi-sws.org/~viktor/" title="Viktor Vafeiadis">V. Vafeiadis</a>
+          </li>
         
-        
-      &lt;/div&gt;
+      
+      </ul>
+</div>
+
+<p>The second paper is on a refinement-based framework for compositionally verifying programs composed of modules written in different languages (e.g. ASM and C).</p>
+
+<div class="paper-card" id="popl2022">
     
-      &lt;div class=&quot;venue&quot;&gt;
-        &lt;span class=&quot;venue&quot;&gt;POPL&lt;/span&gt;
-        &lt;span class=&quot;year&quot;&gt;2023&lt;/span&gt;
-      &lt;/div&gt;
-      &lt;div class=&quot;title&quot;&gt;
-        &lt;a href=&quot;/research/papers/2022/durable-linearizability.html&quot;&gt;The Path to Durable Linearizability&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;ul class=&quot;authors&quot;&gt;
-      
+      <div class="links">
         
         
-          &lt;li class=&quot;author me&quot;&gt;E. D&apos;Osualdo&lt;/li&gt;
-        
-      
         
         
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;https://www.soundandcomplete.org/&quot; title=&quot;Azalea Raad&quot;&gt;A. Raad&lt;/a&gt;
-          &lt;/li&gt;
-        
-      
         
         
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;https://people.mpi-sws.org/~viktor/&quot; title=&quot;Viktor Vafeiadis&quot;&gt;V. Vafeiadis&lt;/a&gt;
-          &lt;/li&gt;
+        <a href="https://plv.mpi-sws.org/dimsum/paper.pdf" class="button primary"><i class="fa-solid fa-download"></i>Pdf</a>
         
-      
-      &lt;/ul&gt;
-&lt;/div&gt;
-
-&lt;p&gt;The second paper is on a refinement-based framework for compositionally verifying programs composed of modules written in different languages (e.g. ASM and C).&lt;/p&gt;
-
-&lt;div class=&quot;paper-card&quot; id=&quot;popl2022&quot;&gt;
+        
+      </div>
     
-      &lt;div class=&quot;links&quot;&gt;
+      <div class="venue">
+        <span class="venue">POPL</span>
+        <span class="year">2023</span>
+      </div>
+      <div class="title">
+        <a href="/research/papers/2022/dimsum.html">DimSum: A Decentralized Approach to Multi-language Semantics and Verification</a>
+      </div>
+      <ul class="authors">
+      
         
         
+          <li class="author">
+            <a href="https://people.mpi-sws.org/~msammler/" title="Michael Sammler">M. Sammler</a>
+          </li>
+        
+      
         
         
+          <li class="author">
+            <a href="https://people.mpi-sws.org/~spies/" title="Simon Spies">S. Spies</a>
+          </li>
+        
+      
         
         
-        &lt;a href=&quot;https://plv.mpi-sws.org/dimsum/paper.pdf&quot; class=&quot;button primary&quot;&gt;&lt;i class=&quot;fa-solid fa-download&quot;&gt;&lt;/i&gt;Pdf&lt;/a&gt;
+          <li class="author">
+            <a href="https://www.mpi-sws.org/people/youngju/" title="Youngju Song">Y. Song</a>
+          </li>
+        
+      
         
         
-      &lt;/div&gt;
+          <li class="author me">E. D'Osualdo</li>
+        
+      
+        
+        
+          <li class="author">
+            <a href="https://robbertkrebbers.nl" title="Robbert Krebbers">R. Krebbers</a>
+          </li>
+        
+      
+        
+        
+          <li class="author">
+            <a href="https://people.mpi-sws.org/~dg/" title="Deepak Garg">D. Garg</a>
+          </li>
+        
+      
+        
+        
+          <li class="author">
+            <a href="https://people.mpi-sws.org/~dreyer/" title="Derek Dreyer">D. Dreyer</a>
+          </li>
+        
+      
+      </ul>
+</div>]]></content><author><name>Emanuele D&apos;Osualdo</name><email>emanuele.dosualdo@gmail.com</email></author><category term="conference" /><summary type="html"><![CDATA[Goodbye mom, I'm going to Boston ♫]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://emanueledosualdo.com/images/logo.png" /><media:content medium="image" url="https://emanueledosualdo.com/images/logo.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">I’m at SPLASH’22!</title><link href="https://emanueledosualdo.com/blog/2022/splash.html" rel="alternate" type="text/html" title="I’m at SPLASH’22!" /><published>2022-12-05T00:00:00+01:00</published><updated>2022-12-05T00:00:00+01:00</updated><id>https://emanueledosualdo.com/blog/2022/splash</id><content type="html" xml:base="https://emanueledosualdo.com/blog/2022/splash.html"><![CDATA[<p>I will be giving two talks at <a href="https://2022.splashcon.org/">OOPSLA</a> which this year is in Auckland, New Zealand!</p>
+
+<p>The <a href="https://2022.splashcon.org/details/splash-2022-oopsla/55/A-Bunch-of-Sessions-A-Propositions-as-Sessions-Interpretation-of-Bunched-Implication">first talk</a> is about my work with Dan Frumin, Bas van den Heuvel and Jorge Pérez, on a session typed π-calculus obtained through a correspondence with the Logic of Bunched Implications (the core of Separation Logic).</p>
+
+<div class="paper-card" id="oopsla2022">
     
-      &lt;div class=&quot;venue&quot;&gt;
-        &lt;span class=&quot;venue&quot;&gt;POPL&lt;/span&gt;
-        &lt;span class=&quot;year&quot;&gt;2023&lt;/span&gt;
-      &lt;/div&gt;
-      &lt;div class=&quot;title&quot;&gt;
-        &lt;a href=&quot;/research/papers/2022/dimsum.html&quot;&gt;DimSum: A Decentralized Approach to Multi-language Semantics and Verification&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;ul class=&quot;authors&quot;&gt;
-      
+      <div class="links">
         
         
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;https://people.mpi-sws.org/~msammler/&quot; title=&quot;Michael Sammler&quot;&gt;M. Sammler&lt;/a&gt;
-          &lt;/li&gt;
-        
-      
         
         
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;https://people.mpi-sws.org/~spies/&quot; title=&quot;Simon Spies&quot;&gt;S. Spies&lt;/a&gt;
-          &lt;/li&gt;
         
-      
+        <a href="https://arxiv.org/abs/2209.05421" class="button"><i class="fa-solid fa-file-lines"></i>ArXiv</a>
         
         
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;https://www.mpi-sws.org/people/youngju/&quot; title=&quot;Youngju Song&quot;&gt;Y. Song&lt;/a&gt;
-          &lt;/li&gt;
-        
-      
+        <a href="https://arxiv.org/pdf/2209.05421.pdf" class="button primary"><i class="fa-solid fa-download"></i>Pdf</a>
         
         
-          &lt;li class=&quot;author me&quot;&gt;E. D&apos;Osualdo&lt;/li&gt;
-        
-      
-        
-        
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;https://robbertkrebbers.nl&quot; title=&quot;Robbert Krebbers&quot;&gt;R. Krebbers&lt;/a&gt;
-          &lt;/li&gt;
-        
-      
-        
-        
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;https://people.mpi-sws.org/~dg/&quot; title=&quot;Deepak Garg&quot;&gt;D. Garg&lt;/a&gt;
-          &lt;/li&gt;
-        
-      
-        
-        
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;https://people.mpi-sws.org/~dreyer/&quot; title=&quot;Derek Dreyer&quot;&gt;D. Dreyer&lt;/a&gt;
-          &lt;/li&gt;
-        
-      
-      &lt;/ul&gt;
-&lt;/div&gt;
-
-</description>
-        <pubDate>Tue, 20 Dec 2022 00:00:00 +0000</pubDate>
-        <link>http://emanueledosualdo.com/blog/2022/popl.html</link>
-        <guid isPermaLink="true">http://emanueledosualdo.com/blog/2022/popl.html</guid>
-        
-        <category>conference</category>
-        
-        
-      </item>
+      </div>
     
-      <item>
-        <title>I&apos;m at SPLASH&apos;22!</title>
-        <description>&lt;p&gt;I will be giving two talks at &lt;a href=&quot;https://2022.splashcon.org/&quot;&gt;OOPSLA&lt;/a&gt; which this year is in Auckland, New Zealand!&lt;/p&gt;
+      <div class="venue">
+        <span class="venue">OOPSLA</span>
+        <span class="year">2022</span>
+      </div>
+      <div class="title">
+        <a href="/research/papers/2022/bunch-of-sessions.html">A Bunch of Sessions: A Propositions-as-Sessions Interpretation of Bunched Implications in Channel-Based Concurrency</a>
+      </div>
+      <ul class="authors">
+      
+        
+        
+          <li class="author">
+            <a href="https://groupoid.moe/" title="Dan Frumin">D. Frumin</a>
+          </li>
+        
+      
+        
+        
+          <li class="author me">E. D'Osualdo</li>
+        
+      
+        
+        
+          <li class="author">
+            <a href="https://basvdheuvel.github.io/" title="Bas van den Heuvel">B. v/d Heuvel</a>
+          </li>
+        
+      
+        
+        
+          <li class="author">
+            <a href="https://www.jperez.nl/" title="Jorge A. Pérez">J. A. Pérez</a>
+          </li>
+        
+      
+      </ul>
+</div>
 
-&lt;p&gt;The &lt;a href=&quot;https://2022.splashcon.org/details/splash-2022-oopsla/55/A-Bunch-of-Sessions-A-Propositions-as-Sessions-Interpretation-of-Bunched-Implication&quot;&gt;first talk&lt;/a&gt; is about my work with Dan Frumin, Bas van den Heuvel and Jorge Perez, on a session typed π-calculus obtained through a correspondence with the Logic of Bunched Implication (the core of Separation Logic).&lt;/p&gt;
+<p>The <a href="https://2022.splashcon.org/details/splash-2022-oopsla/35/Proving-Hypersafety-Compositionally">second talk</a> is about my work with Azadeh Farzan and Derek Dreyer, on bringing compositionality to relational proofs of hypersafety properties.</p>
 
-&lt;div class=&quot;paper-card&quot; id=&quot;oopsla2022&quot;&gt;
+<div class="paper-card" id="oopsla2022">
     
-      &lt;div class=&quot;links&quot;&gt;
+      <div class="links">
         
         
         
         
         
-        &lt;a href=&quot;http://arxiv.org/abs/2209.05421&quot; class=&quot;button&quot;&gt;&lt;i class=&quot;fa-solid fa-file-lines&quot;&gt;&lt;/i&gt;ArXiv&lt;/a&gt;
+        <a href="https://arxiv.org/abs/2209.07448" class="button"><i class="fa-solid fa-file-lines"></i>ArXiv</a>
         
         
-        &lt;a href=&quot;https://arxiv.org/pdf/2209.05421.pdf&quot; class=&quot;button primary&quot;&gt;&lt;i class=&quot;fa-solid fa-download&quot;&gt;&lt;/i&gt;Pdf&lt;/a&gt;
+        <a href="https://arxiv.org/pdf/2209.07448.pdf" class="button primary"><i class="fa-solid fa-download"></i>Pdf</a>
         
         
-      &lt;/div&gt;
+      </div>
     
-      &lt;div class=&quot;venue&quot;&gt;
-        &lt;span class=&quot;venue&quot;&gt;OOPSLA&lt;/span&gt;
-        &lt;span class=&quot;year&quot;&gt;2022&lt;/span&gt;
-      &lt;/div&gt;
-      &lt;div class=&quot;title&quot;&gt;
-        &lt;a href=&quot;/research/papers/2022/bunch-of-sessions.html&quot;&gt;A Bunch of Sessions: A Propositions-as-Sessions Interpretation of Bunched Implications in Channel-Based Concurrency&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;ul class=&quot;authors&quot;&gt;
+      <div class="venue">
+        <span class="venue">OOPSLA</span>
+        <span class="year">2022</span>
+      </div>
+      <div class="title">
+        <a href="/research/papers/2022/hypersafety.html">Proving Hypersafety Compositionally</a>
+      </div>
+      <ul class="authors">
       
         
         
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;https://groupoid.moe/&quot; title=&quot;Dan Frumin&quot;&gt;D. Frumin&lt;/a&gt;
-          &lt;/li&gt;
-        
-      
-        
-        
-          &lt;li class=&quot;author me&quot;&gt;E. D&apos;Osualdo&lt;/li&gt;
+          <li class="author me">E. D'Osualdo</li>
         
       
         
         
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;https://basvdheuvel.github.io/&quot; title=&quot;Bas van den Heuvel&quot;&gt;B. v/d Heuvel&lt;/a&gt;
-          &lt;/li&gt;
+          <li class="author">
+            <a href="#" title="Azadeh Farzan">A. Farzan</a>
+          </li>
         
       
         
         
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;https://www.jperez.nl/&quot; title=&quot;Jorge A. Pérez&quot;&gt;J. A. Pérez&lt;/a&gt;
-          &lt;/li&gt;
+          <li class="author">
+            <a href="https://people.mpi-sws.org/~dreyer/" title="Derek Dreyer">D. Dreyer</a>
+          </li>
         
       
-      &lt;/ul&gt;
-&lt;/div&gt;
+      </ul>
+</div>]]></content><author><name>Emanuele D&apos;Osualdo</name><email>emanuele.dosualdo@gmail.com</email></author><category term="conference" /><summary type="html"><![CDATA[And visiting New Zealand for the first time!]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://emanueledosualdo.com/images/logo.png" /><media:content medium="image" url="https://emanueledosualdo.com/images/logo.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Announcement: Marie Curie Fellowship</title><link href="https://emanueledosualdo.com/blog/2018/announce-marie-curie-fellowship.html" rel="alternate" type="text/html" title="Announcement: Marie Curie Fellowship" /><published>2018-09-01T00:00:00+02:00</published><updated>2018-09-01T00:00:00+02:00</updated><id>https://emanueledosualdo.com/blog/2018/announce-marie-curie-fellowship</id><content type="html" xml:base="https://emanueledosualdo.com/blog/2018/announce-marie-curie-fellowship.html"><![CDATA[<p>I am very happy to announce that from September 2018 I will be a <strong>Marie Curie Fellow</strong> at Imperial College.
+My project “<strong>Ve</strong>rification through <strong>S</strong>ecurity and <strong>P</strong>rogress <strong>A</strong>bstractions” (VeSPA) was awarded a <a href="https://ec.europa.eu/research/mariecurieactions/actions/individual-fellowships_en">Marie Curie Individual Fellowship</a> for 2 years.
+I will be working with Philippa Gardner to explore new ways to effectively prove <strong>Progress</strong> (aka liveness) and <strong>Security</strong> (e.g. secrecy) of concurrent programs.</p>
 
-&lt;p&gt;The &lt;a href=&quot;https://2022.splashcon.org/details/splash-2022-oopsla/35/Proving-Hypersafety-Compositionally&quot;&gt;second talk&lt;/a&gt; is about my work with Azadeh Farzan and Derek Dreyer, on bringing compositionality to relational proofs of hypersafety properties.&lt;/p&gt;
+<h2 id="project-background">Project background</h2>
 
-&lt;div class=&quot;paper-card&quot; id=&quot;oopsla2022&quot;&gt;
-    
-      &lt;div class=&quot;links&quot;&gt;
-        
-        
-        
-        
-        
-        &lt;a href=&quot;http://arxiv.org/abs/2209.07448&quot; class=&quot;button&quot;&gt;&lt;i class=&quot;fa-solid fa-file-lines&quot;&gt;&lt;/i&gt;ArXiv&lt;/a&gt;
-        
-        
-        &lt;a href=&quot;https://arxiv.org/pdf/2209.07448.pdf&quot; class=&quot;button primary&quot;&gt;&lt;i class=&quot;fa-solid fa-download&quot;&gt;&lt;/i&gt;Pdf&lt;/a&gt;
-        
-        
-      &lt;/div&gt;
-    
-      &lt;div class=&quot;venue&quot;&gt;
-        &lt;span class=&quot;venue&quot;&gt;OOPSLA&lt;/span&gt;
-        &lt;span class=&quot;year&quot;&gt;2022&lt;/span&gt;
-      &lt;/div&gt;
-      &lt;div class=&quot;title&quot;&gt;
-        &lt;a href=&quot;/research/papers/2022/hypersafety.html&quot;&gt;Proving Hypersafety Compositionally&lt;/a&gt;
-      &lt;/div&gt;
-      &lt;ul class=&quot;authors&quot;&gt;
-      
-        
-        
-          &lt;li class=&quot;author me&quot;&gt;E. D&apos;Osualdo&lt;/li&gt;
-        
-      
-        
-        
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;#&quot; title=&quot;Azadeh Farzan&quot;&gt;A. Farzan&lt;/a&gt;
-          &lt;/li&gt;
-        
-      
-        
-        
-          &lt;li class=&quot;author&quot;&gt;
-            &lt;a href=&quot;https://people.mpi-sws.org/~dreyer/&quot; title=&quot;Derek Dreyer&quot;&gt;D. Dreyer&lt;/a&gt;
-          &lt;/li&gt;
-        
-      
-      &lt;/ul&gt;
-&lt;/div&gt;
+<p>With the growing number of sensitive tasks that we delegate to algorithms, the development of methods to certify their trustworthiness is of paramount importance. The VeSPA project is grounded in formal methods: the challenge is to certify correctness criteria with a mathematically rigorous—and, ideally, automatically produced—proof. Modern technology is characterised by a shift of paradigm: the view of computation as carried out by a single agent as a sequence of steps transforming some input into some output—aka sequential computation—is not a satisfactory model of real-world systems anymore. Instead, we are increasingly relying on software that is organised as a decentralised collection of interacting components: our mobile phones, web servers, even our watches. Computation/services carried out by a dynamic network of interacting components is what we call <em>concurrent</em> computation. Our trust in these systems relies on a range of interdependent properties:</p>
 
-</description>
-        <pubDate>Mon, 05 Dec 2022 00:00:00 +0000</pubDate>
-        <link>http://emanueledosualdo.com/blog/2022/splash.html</link>
-        <guid isPermaLink="true">http://emanueledosualdo.com/blog/2022/splash.html</guid>
-        
-        <category>conference</category>
-        
-        
-      </item>
-    
-      <item>
-        <title>Announcement: Marie-Curie Fellowship</title>
-        <description>&lt;p&gt;I am very happy to announce that from September 2018 I will be a &lt;strong&gt;Marie-Curie Fellow&lt;/strong&gt; at Imperial College.
-My project “&lt;strong&gt;Ve&lt;/strong&gt;rification through &lt;strong&gt;S&lt;/strong&gt;ecurity and &lt;strong&gt;P&lt;/strong&gt;rogress &lt;strong&gt;A&lt;/strong&gt;bstractions” (VeSPA) was awarded a &lt;a href=&quot;https://ec.europa.eu/research/mariecurieactions/actions/individual-fellowships_en&quot;&gt;Marie-Curie Individual Fellowship&lt;/a&gt; for 2 years.
-I will be working with Philippa Gardner to explore new ways to effectively prove &lt;strong&gt;Progress&lt;/strong&gt; (aka liveness) and &lt;strong&gt;Security&lt;/strong&gt; (eg. secrecy) of concurrent programs.&lt;/p&gt;
+<ul>
+  <li><strong>Safety:</strong> nothing bad can ever happen. <em>Can the system crash?</em></li>
+  <li><strong>Progress:</strong> something good eventually happens. <em>Will the system be reactive to requests?</em></li>
+  <li><strong>Security:</strong> no secret is ever leaked. <em>Does the system protect sensitive information from intruders?</em></li>
+</ul>
 
-&lt;h2 id=&quot;project-background&quot;&gt;Project background&lt;/h2&gt;
+<p>Analysing these properties is vastly more complicated for concurrent software: the decentralised interaction between processes introduces much more subtle behaviour than what is found in sequential centralised computation. This superior complexity is reflected by the level of formal methods adoption by the industry. Success stories such as Facebook’s Infer and Microsoft SLAM typically focus on safety of essentially sequential programs. Concurrency-related aspects are either grossly over-approximated, ignored, or handled by informal arguments. The main reason for this disconnect is what I call the <strong>analysis scalability problem</strong>. A proof certifying safety of a concurrent system needs to take into consideration all possible executions, sometimes in an open environment. The space of all possible interactions and interferences is so large and complex that we lack proper tools to reason about it, both manually and automatically. In other words, our understanding of concurrency does not scale, yet.</p>
 
-&lt;p&gt;With the growing number of sensitive tasks that we delegate to algorithms, the development of methods to certify their trustworthiness is of paramount importance. The VeSPA project is grounded in formal methods: the challenge is to certify correctness criteria with a mathematically rigorous—and, ideally, automatically produced—proof. Modern technology is characterised by a shift of paradigm: the view of computation as carried out by a single agent as a sequence of steps transforming some input into some output—aka sequential computation—is not a satisfactory model of real-world systems anymore. Instead, we are increasingly relying on software that is organised as a decentralised collection of interacting components: our mobile phones, web servers, even our watches. Computation/services carried out by a dynamic network of interacting components is what we call &lt;em&gt;concurrent&lt;/em&gt; computation. Our trust in these systems relies on a range of interdependent properties:&lt;/p&gt;
+<h2 id="my-approach">My approach</h2>
 
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Safety:&lt;/strong&gt; nothing bad can ever happen. &lt;em&gt;Can the system crash?&lt;/em&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Progress:&lt;/strong&gt; something good eventually happens. &lt;em&gt;Will the system be reactive to requests?&lt;/em&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Security:&lt;/strong&gt; no secret is ever leaked. &lt;em&gt;Does the system protect sensitive information from intruders?&lt;/em&gt;&lt;/li&gt;
-&lt;/ul&gt;
+<p>Concurrent software is difficult: difficult to design, to understand, and to formally analyse.
+Software engineers have developed a number of patterns, strategies, practices to help <em>designing</em> concurrent software.
+Two invaluable principles used to tame the complexity of design are:</p>
 
-&lt;p&gt;Analysing these properties is vastly more complicated for concurrent software: the decentralised interaction between processes introduces much more subtle behaviour than what is found in sequential centralised computation. This superior complexity is reflected by the level of formal methods adoption by the industry. Success stories such as Facebook’s Infer and Microsoft SLAM typically focus on safety of essentially sequential programs. Concurrency-related aspects are either grossly over-approximated, ignored, or handled by informal arguments. The main reason for this disconnect is what I call the &lt;strong&gt;analysis scalability problem&lt;/strong&gt;. A proof certifying safety of a concurrent system needs to take into consideration all possible executions, sometimes in an open environment. The space of all possible interactions and interferences is so large and complex that we lack proper tools to reason about it, both manually and automatically. In other words, our understanding of concurrency does not scale, yet.&lt;/p&gt;
-
-&lt;h2 id=&quot;my-approach&quot;&gt;My approach&lt;/h2&gt;
-
-&lt;p&gt;Concurrent software is difficult: difficult to design, to understand, and to formally analyse.
-Software engineers have developed a number of patterns, strategies, practices to help &lt;em&gt;designing&lt;/em&gt; concurrent software.
-Two invaluable principles used to tame the complexity of design are:&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;Locality &amp;amp; Composition&lt;/strong&gt;&lt;br /&gt;
+<ul>
+  <li>
+    <p><strong>Locality &amp; Composition</strong><br />
  Software should be the composition of loosely-coupled components interacting in a local way.
  More concretely, a component should affect and be affected by a well-identified set of resources and processes; thus avoiding global effects, which give rise to unmanageable monolithic systems. 
- The behaviour of a composite system should be a simple composition of the behaviour of the individual components.&lt;br /&gt;
- I call this a &lt;em&gt;compositional&lt;/em&gt; design.&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;&lt;strong&gt;Abstraction&lt;/strong&gt;&lt;br /&gt;
+ The behaviour of a composite system should be a simple composition of the behaviour of the individual components.<br />
+ I call this a <em>compositional</em> design.</p>
+  </li>
+  <li>
+    <p><strong>Abstraction</strong><br />
  Software is built on top of other software. The functionality of a component should be packaged into an external interface which hides the specific internal implementation choices.
- The software component thus becomes reusable.&lt;br /&gt;
- I call this a &lt;em&gt;modular&lt;/em&gt; design.&lt;/p&gt;
-  &lt;/li&gt;
-&lt;/ul&gt;
+ The software component thus becomes reusable.<br />
+ I call this a <em>modular</em> design.</p>
+  </li>
+</ul>
 
-&lt;p&gt;The VeSPA approach is to promote these principles from guides to the design, to strategies for proving correctness, of systems.
+<p>The VeSPA approach is to promote these principles from guides to the design, to strategies for proving correctness, of systems.
 Specifically, a proof for a software component should be as compositional as the design of the system. It should also be as reusable as the software component.
 By making proofs compositional and modular, we can solve the analysis scalability problem: proving a system correct has the same complexity as designing it.
 Proving the interaction of loosely-coupled components correct would be done by composing loosely-coupled proofs.
 Reusing a software component would allow its correctness proof to be reused.
-Thanks to abstraction, re-implementations of a software component which satisfy the same external interface would only require to re-prove correctness of the component, but not of the component that use its external interface.&lt;/p&gt;
+Thanks to abstraction, re-implementations of a software component which satisfy the same external interface would only require to re-prove correctness of the component, but not of the components that use its external interface.</p>
 
-&lt;p&gt;To realise this vision, VeSPA attacks the analysis scalability problem for Progress and Security of concurrent software, from the point of view of Verified Specification. A specification is a formalisation of the intended behaviour of a software component. A specification is verified against a component, when there is formal proof that the component indeed has the behaviour described by the specification.
-The design of specifications is crucial in supporting Locality&amp;amp;Composition and Abstraction.
+<p>To realise this vision, VeSPA attacks the analysis scalability problem for Progress and Security of concurrent software, from the point of view of Verified Specification. A specification is a formalisation of the intended behaviour of a software component. A specification is verified against a component, when there is formal proof that the component indeed has the behaviour described by the specification.
+The design of specifications is crucial in supporting Locality&amp;Composition and Abstraction.
 Current specification formats for concurrent systems fundamentally lack these characteristics, especially if one considers Progress and Security.
-VeSPA’s line of attack is based on a synergy between insights gained in my previous work and Gardner’s.&lt;/p&gt;
+VeSPA’s line of attack is based on a synergy between insights gained in my previous work and Gardner’s.</p>
 
-&lt;p&gt;For more on the project &lt;a href=&quot;/research/projects/VeSPA&quot;&gt;&lt;strong&gt;watch this space&lt;/strong&gt;&lt;/a&gt;!&lt;/p&gt;
+<p>For more on the project <a href="/research/projects/VeSPA"><strong>watch this space</strong></a>!</p>]]></content><author><name>Emanuele D&apos;Osualdo</name><email>emanuele.dosualdo@gmail.com</email></author><category term="projects" /><category term="VeSPA" /><summary type="html"><![CDATA[My project got funded from Sept 18]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://emanueledosualdo.com/images/logo.png" /><media:content medium="image" url="https://emanueledosualdo.com/images/logo.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Magritte, and the scientist’s condition</title><link href="https://emanueledosualdo.com/blog/2018/the-scientists-condition.html" rel="alternate" type="text/html" title="Magritte, and the scientist’s condition" /><published>2018-02-20T00:00:00+01:00</published><updated>2018-02-20T00:00:00+01:00</updated><id>https://emanueledosualdo.com/blog/2018/the-scientists-condition</id><content type="html" xml:base="https://emanueledosualdo.com/blog/2018/the-scientists-condition.html"><![CDATA[<p>I always liked Magritte, his witty enigmas on frame, the hard fundamental questions he explores with such clarity.
+I particularly resonate with the questions about language and meaning: these fundamental questions motivate both my interests in Computer Science and in Music.</p>
 
-</description>
-        <pubDate>Sat, 01 Sep 2018 00:00:00 +0100</pubDate>
-        <link>http://emanueledosualdo.com/blog/2018/announce-marie-curie-fellowship.html</link>
-        <guid isPermaLink="true">http://emanueledosualdo.com/blog/2018/announce-marie-curie-fellowship.html</guid>
-        
-        <category>projects</category>
-        
-        <category>VeSPA</category>
-        
-        
-      </item>
-    
-      <item>
-        <title>Magritte, and the scientist&apos;s condition</title>
-        <description>&lt;p&gt;I always liked Magritte, his witty enigmas on frame, the hard fundamental questions he explores with such clarity.
-I particularly resonate with the questions about language and meaning: these fundamental questions motivate both my interests in Computer Science and in Music.&lt;/p&gt;
-
-&lt;p&gt;About a year ago, I went with some friends to the Schirn museum in Frankfurt which hosted a temporary exposition entitled &lt;em&gt;“Magritte. The Treachery Of Images”&lt;/em&gt;.
+<p>About a year ago, I went with some friends to the Schirn museum in Frankfurt which hosted a temporary exhibition entitled <em>“Magritte. The Treachery of Images”</em>.
 Among many notable works, two of them suggested to me a metaphor that I want to share with you:
-&lt;em&gt;La condition humaine&lt;/em&gt; (the human condition) and 
-&lt;em&gt;La belle captive&lt;/em&gt; (the beautiful prisoner).&lt;/p&gt;
+<em>La condition humaine</em> (the human condition) and 
+<em>La belle captive</em> (the beautiful prisoner).</p>
 
-&lt;p&gt;&lt;em&gt;La condition humaine&lt;/em&gt; plays with perception, representation, the concept of reality.&lt;/p&gt;
+<p><em>La condition humaine</em> plays with perception, representation, the concept of reality.</p>
 
-&lt;figure&gt;
-    &lt;img src=&quot;/images/posts/2018-02-20-the-scientists-condition/magritte-the-human-condition.jpg&quot; /&gt;&lt;figcaption&gt;&lt;p&gt;&lt;strong&gt;René Magritte&lt;/strong&gt;, &lt;em&gt;La condition humaine&lt;/em&gt; (1935)&lt;/p&gt;
-&lt;/figcaption&gt;
-  &lt;/figure&gt;
+<figure>
+    <img src="/images/posts/2018-02-20-the-scientists-condition/magritte-the-human-condition.jpg" /><figcaption><p><strong>René Magritte</strong>, <em>La condition humaine</em> (1935)</p>
+</figcaption>
+  </figure>
 
-&lt;p&gt;The theme of the painting frame containing an image indistinguishable from the background is reinterpreted with a strong reference to Plato’s &lt;em&gt;allegory of the cave&lt;/em&gt;.
+<p>The theme of the painting frame containing an image indistinguishable from the background is reinterpreted with a strong reference to Plato’s <em>allegory of the cave</em>.
 The viewer is in the cavern, as all humanity, forced to look outside facing the dilemma of believing one’s own perception.
 Is the background real? Is the frame real? How can I know the difference between what’s on the frame and what’s behind it? What if the whole picture is a painting, including the cavern?
-The enigma is so poignantly expressed, the question underlined by the title so powerful.&lt;/p&gt;
+The enigma is so poignantly expressed, the question underlined by the title so powerful.</p>
 
-&lt;p&gt;Not far from it, another painting resonated with the first: &lt;em&gt;La belle captive&lt;/em&gt;.
-This time the setting is a beach, another frame mocking the background in front of us.&lt;/p&gt;
+<p>Not far from it, another painting resonated with the first: <em>La belle captive</em>.
+This time the setting is a beach, another frame mocking the background in front of us.</p>
 
-&lt;figure&gt;
-    &lt;img src=&quot;/images/posts/2018-02-20-the-scientists-condition/magritte-la-belle-captive.jpg&quot; /&gt;&lt;figcaption&gt;&lt;p&gt;&lt;strong&gt;René Magritte&lt;/strong&gt;, &lt;em&gt;La belle captive&lt;/em&gt; (1950)&lt;/p&gt;
-&lt;/figcaption&gt;
-  &lt;/figure&gt;
+<figure>
+    <img src="/images/posts/2018-02-20-the-scientists-condition/magritte-la-belle-captive.jpg" /><figcaption><p><strong>René Magritte</strong>, <em>La belle captive</em> (1950)</p>
+</figcaption>
+  </figure>
 
-&lt;p&gt;There is a crucial detail in this painting that, I think, really sets it apart from the first: the reflection of the fire on the frame.
-It is this detail that made me think: the perfect title for this would be &lt;strong&gt;“The scientist’s condition”&lt;/strong&gt;.
+<p>There is a crucial detail in this painting that, I think, really sets it apart from the first: the reflection of the fire on the frame.
+It is this detail that made me think: the perfect title for this would be <strong>“The scientist’s condition”</strong>.
 I like to read this painting as a metaphor for the scientist’s philosophical stance on reality.
 Yes, we are all tricked by our perceptions, and we are trapped in the enigma of what’s real; and Science cannot resolve this enigma for us.
-But Science has the crucial role of the fire in &lt;em&gt;La belle captive:&lt;/em&gt; it constantly reminds us of the issue, and prevents us from indulging in a comforting self-delusion of knowing what is true.
-The reflection of the fire on the frame is there to warn us about the possible deception, and serves as a test for what is &lt;em&gt;not&lt;/em&gt; true.&lt;/p&gt;
+But Science has the crucial role of the fire in <em>La belle captive:</em> it constantly reminds us of the issue, and prevents us from indulging in a comforting self-delusion of knowing what is true.
+The reflection of the fire on the frame is there to warn us about the possible deception, and serves as a test for what is <em>not</em> true.</p>
 
-&lt;p&gt;It always surprises me how the stereotype of the scientist is often portrayed in the media as almost the opposite of what I just proposed: that is, an arrogant hyper-rational know-it-all.
-I think this stems from a crucial misunderstanding: being certain (through evidence) of something being &lt;strong&gt;false&lt;/strong&gt;, does not imply the arrogance of knowing what is &lt;strong&gt;true&lt;/strong&gt;.
-To the contrary, a scientist cannot ignore what the fire’s reflection is revealing: all your knowledge is, given the facts, simply your best hypothesis of what reality is.&lt;/p&gt;
+<p>It always surprises me how the stereotype of the scientist is often portrayed in the media as almost the opposite of what I just proposed: that is, an arrogant hyper-rational know-it-all.
+I think this stems from a crucial misunderstanding: being certain (through evidence) of something being <strong>false</strong>, does not imply the arrogance of knowing what is <strong>true</strong>.
+To the contrary, a scientist cannot ignore what the fire’s reflection is revealing: all your knowledge is, given the facts, simply your best hypothesis of what reality is.</p>
 
-&lt;p&gt;The scientist’s condition is a difficult one, requiring the strength to constantly deal with ontological uncertainty and ambiguity. But if you want to be intellectually honest, it is the only tenable position.&lt;/p&gt;
-
-</description>
-        <pubDate>Tue, 20 Feb 2018 00:00:00 +0000</pubDate>
-        <link>http://emanueledosualdo.com/blog/2018/the-scientists-condition.html</link>
-        <guid isPermaLink="true">http://emanueledosualdo.com/blog/2018/the-scientists-condition.html</guid>
-        
-        <category>science</category>
-        
-        
-      </item>
-    
-      <item>
-        <title>Stargazer: understanding the &amp;pi;-calculus, visually</title>
-        <description>&lt;p&gt;During my PhD I worked on analysis of concurrent programs,
+<p>The scientist’s condition is a difficult one, requiring the strength to constantly deal with ontological uncertainty and ambiguity. But if you want to be intellectually honest, it is the only tenable position.</p>]]></content><author><name>Emanuele D&apos;Osualdo</name><email>emanuele.dosualdo@gmail.com</email></author><category term="science" /><summary type="html"><![CDATA[A reflection on two paintings]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://emanueledosualdo.com/images/posts/2018-02-20-the-scientists-condition/magritte-la-belle-captive.jpg" /><media:content medium="image" url="https://emanueledosualdo.com/images/posts/2018-02-20-the-scientists-condition/magritte-la-belle-captive.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Stargazer: understanding the π-calculus, visually</title><link href="https://emanueledosualdo.com/blog/2017/stargazer-release.html" rel="alternate" type="text/html" title="Stargazer: understanding the π-calculus, visually" /><published>2017-10-31T00:00:00+01:00</published><updated>2017-10-31T00:00:00+01:00</updated><id>https://emanueledosualdo.com/blog/2017/stargazer-release</id><content type="html" xml:base="https://emanueledosualdo.com/blog/2017/stargazer-release.html"><![CDATA[<p>During my PhD I worked on analysis of concurrent programs,
 using the π-calculus as a model of concurrent computation.
 The π-calculus is like the λ-calculus of concurrency:
 a minimalistic calculus to represent concurrent computation (as opposed to sequential) that is universal (can compute any computable function).
 Although there is great beauty in its theory,
-people often find its syntax cryptic and is semantics too abstract.
-Another common complaint is that it seems too removed from actual programming languages, and is only a toy for theorists.&lt;/p&gt;
+people often find its syntax cryptic and its semantics too abstract.
+Another common complaint is that it seems too removed from actual programming languages, and is only a toy for theorists.</p>
 
-&lt;p&gt;To the contrary, I believe the π-calculus has a lot to offer to the wider CS community, if only it was made more accessible.
-So, to be able to convey the core concepts and ideas to fellow researchers and students, I developed a simple visual simulator for the π-calculus, which I call &lt;em&gt;Stargazer&lt;/em&gt;.&lt;/p&gt;
+<p>To the contrary, I believe the π-calculus has a lot to offer to the wider CS community, if only it was made more accessible.
+So, to be able to convey the core concepts and ideas to fellow researchers and students, I developed a simple visual simulator for the π-calculus, which I call <em>Stargazer</em>.</p>
 
-&lt;p&gt;&lt;strong&gt;Disclaimer:&lt;/strong&gt; the current version grew out of an initial prototype that I enhanced at each presentation. It is now a bit of a Frankenstein monster inside, and could be made much more efficient. I planned a rewrite before releasing it, but it is clear now that this will never happen.
-So I decided to fight my perfectionist’s paralysis and just publish what I have got.&lt;/p&gt;
+<p><strong>Disclaimer:</strong> the current version grew out of an initial prototype that I enhanced at each presentation. It is now a bit of a Frankenstein monster inside, and could be made much more efficient. I planned a rewrite before releasing it, but it is clear now that this will never happen.
+So I decided to fight my perfectionist’s paralysis and just publish what I have got.</p>
 
-&lt;h2 id=&quot;try-it-at-stargazeremanueledosualdocom&quot;&gt;Try it at &lt;a href=&quot;http://stargazer.emanueledosualdo.com&quot;&gt;stargazer.emanueledosualdo.com&lt;/a&gt;&lt;/h2&gt;
+<h2 id="try-it-at-stargazeremanueledosualdocom">Try it at <a href="http://stargazer.emanueledosualdo.com">stargazer.emanueledosualdo.com</a></h2>
 
-&lt;p&gt;You can try the simulator online, it runs entirely inside the browser.
-For best performance, use it with Chrome (although Firefox is also supported).&lt;/p&gt;
+<p>You can try the simulator online, it runs entirely inside the browser.
+For best performance, use it with Chrome (although Firefox is also supported).</p>
 
-&lt;p class=&quot;centered&quot;&gt;&lt;a href=&quot;http://stargazer.emanueledosualdo.com&quot; class=&quot;button primary&quot;&gt;&lt;i class=&quot;fa-solid fa-rocket&quot;&gt;&lt;/i&gt; Try Stargazer&lt;/a&gt;&lt;/p&gt;
+<p class="centered"><a href="http://stargazer.emanueledosualdo.com" class="button primary"><i class="fa-solid fa-rocket"></i> Try Stargazer</a></p>
 
-&lt;p&gt;I will publish posts on the π-calculus with examples and explanations exploiting the simulator.
-For now let me briefly explain the basic concepts.&lt;/p&gt;
+<p>I will publish posts on the π-calculus with examples and explanations exploiting the simulator.
+For now let me briefly explain the basic concepts.</p>
 
-&lt;div class=&quot;stargazer with-controls labels&quot; data-gist=&quot;6e54093b297c0f9df01d0c82f65b89f6&quot; data-name=&quot;Server&quot;&gt;&lt;/div&gt;
+<div class="stargazer with-controls labels" data-gist="6e54093b297c0f9df01d0c82f65b89f6" data-name="Server"></div>
 
-&lt;p&gt;In the graph above (which is an embedded instance of the simulator)
+<p>In the graph above (which is an embedded instance of the simulator)
 you see the initial configuration of an example π-calculus program.
-In the π-calculus there is a notion of “thread” (called &lt;em&gt;sequential processes&lt;/em&gt;)
-and synchronisation is done by message passing over &lt;em&gt;channels&lt;/em&gt;.
+In the π-calculus there is a notion of “thread” (called <em>sequential processes</em>)
+and synchronisation is done by message passing over <em>channels</em>.
 In the graph, each active thread is represented by a rectangle and each channel by a dot. Threads are connected to every channel they currently know.
 The colours of the threads reflect their current local state.
-This graph is commonly called the &lt;em&gt;communication topology&lt;/em&gt; of the system.
+This graph is commonly called the <em>communication topology</em> of the system.
 If you press “play”, the simulator picks at random enabled transitions and fires them.
-The transitions are specified by the program, which in the above example is the following:&lt;/p&gt;
+The transitions are specified by the program, which in the above example is the following:</p>
 
-&lt;div class=&quot;language-plaintext highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;new s. (S[s] | E[s])
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>new s. (S[s] | E[s])
 
 S[s] := s(x).νd.( A[x,d] | S[s] )
-E[s] := τ.new m.(C[s, m] | E[s]) + τ.νs&apos;.(S[s&apos;] | E[s&apos;] | E[s])
+E[s] := τ.new m.(C[s, m] | E[s]) + τ.νs'.(S[s'] | E[s'] | E[s])
 C[s, m] := τ.( Q[s,m] | C1[s,m])
 C1[s, m] := m(x).C[s, m]
-A[x,d] := x&amp;lt;d&amp;gt;
-Q[s,m] := s&amp;lt;m&amp;gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+A[x,d] := x&lt;d&gt;
+Q[s,m] := s&lt;m&gt;
+</code></pre></div></div>
 
-&lt;p&gt;If you press “open” you will be able to play with the example in the full simulator. Open the “program” sidebar in &lt;em&gt;Stargazer&lt;/em&gt; by pressing the &lt;i class=&quot;fa-solid fa-file-lines&quot;&gt;&lt;/i&gt; button to see the program’s code which can be freely edited.&lt;/p&gt;
+<p>If you press “open” you will be able to play with the example in the full simulator. Open the “program” sidebar in <em>Stargazer</em> by pressing the <i class="fa-solid fa-file-lines"></i> button to see the program’s code which can be freely edited.</p>
 
-&lt;h2 id=&quot;help-issues-and-feedback&quot;&gt;Help, issues and feedback&lt;/h2&gt;
+<h2 id="help-issues-and-feedback">Help, issues and feedback</h2>
 
-&lt;p&gt;For help on how to use it click on the &lt;i class=&quot;fa-solid fa-question&quot;&gt;&lt;/i&gt; button in &lt;em&gt;Stargazer&lt;/em&gt;, where you will find a brief summary of the syntax.
-The project is hosted on &lt;a href=&quot;https://github.com/bordaigorl/stargazer&quot;&gt;GitHub&lt;/a&gt;.
-I am planning to put some basic information in the &lt;a href=&quot;https://github.com/bordaigorl/stargazer/wiki&quot;&gt;wiki&lt;/a&gt;.
+<p>For help on how to use it click on the <i class="fa-solid fa-question"></i> button in <em>Stargazer</em>, where you will find a brief summary of the syntax.
+The project is hosted on <a href="https://github.com/bordaigorl/stargazer">GitHub</a>.
+I am planning to put some basic information in the <a href="https://github.com/bordaigorl/stargazer/wiki">wiki</a>.
 If you find bugs, have feature requests, ideas or comments
-you are most welcome to leave a message in the &lt;a href=&quot;https://github.com/bordaigorl/stargazer/issues&quot;&gt;issues&lt;/a&gt; page.&lt;/p&gt;
+you are most welcome to leave a message in the <a href="https://github.com/bordaigorl/stargazer/issues">issues</a> page.</p>]]></content><author><name>Emanuele D&apos;Osualdo</name><email>emanuele.dosualdo@gmail.com</email></author><category term="picalculus" /><category term="fun" /><summary type="html"><![CDATA[A first public release of my simulator]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://emanueledosualdo.com/images/logo.png" /><media:content medium="image" url="https://emanueledosualdo.com/images/logo.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Why Computer Science is a Science</title><link href="https://emanueledosualdo.com/blog/2017/why-computer-science-is-a-science.html" rel="alternate" type="text/html" title="Why Computer Science is a Science" /><published>2017-02-14T00:00:00+01:00</published><updated>2017-02-14T00:00:00+01:00</updated><id>https://emanueledosualdo.com/blog/2017/why-computer-science-is-a-science</id><content type="html" xml:base="https://emanueledosualdo.com/blog/2017/why-computer-science-is-a-science.html"><![CDATA[<p>The Winter semester just ended here in Kaiserslautern and I gave the last lecture of the <a href="http://concurrency.cs.uni-kl.de/teaching/ConcurrencyTheory_WS_2016_2017.html">Concurrency Theory course</a> I taught.
+We covered Petri nets, WSTS and Process Algebra, exploring their theory with the underlying goal of automatic verification.</p>
 
-</description>
-        <pubDate>Tue, 31 Oct 2017 00:00:00 +0000</pubDate>
-        <link>http://emanueledosualdo.com/blog/2017/stargazer-release.html</link>
-        <guid isPermaLink="true">http://emanueledosualdo.com/blog/2017/stargazer-release.html</guid>
-        
-        <category>picalculus</category>
-        
-        <category>fun</category>
-        
-        
-      </item>
-    
-      <item>
-        <title>Why Computer Science is a Science</title>
-        <description>&lt;p&gt;The Winter semester just ended here in Kaiserslautern and I gave the last lecture of the &lt;a href=&quot;http://concurrency.cs.uni-kl.de/teaching/ConcurrencyTheory_WS_2016_2017.html&quot;&gt;Concurrency Theory course&lt;/a&gt; I taught.
-We covered Petri nets, WSTS and Process Algebra, exploring their theory with the underlying goal of automatic verification.&lt;/p&gt;
+<p>In the middle of the course, I realised that there were times when the students were slightly disoriented by the change of register when changing topic. To help them follow better, I came up with a simple notion that helped guide them to pay attention to the right details.
+What I believe was causing the disorientation was what I called a switch from <strong>problem solving mode</strong> to <strong>conceptual mode</strong>.
+I think making this difference explicit and declaring when I was making the switch helped my students follow the line of reasoning more tightly.
+But I believe these two modes of thinking also help understand why Computer Science is rightfully considered to be part of the Natural Sciences.</p>
 
-&lt;p&gt;In the middle of the course, I realised that there were times where the students were slightly disoriented by the change of register when changing topic. To help them follow better, I came up with a simple notion that helped guiding them to pay attention to the right details.
-What I believe was causing the disorientation was what I called a switch from &lt;strong&gt;problem solving mode&lt;/strong&gt; to &lt;strong&gt;conceptual mode&lt;/strong&gt;.
-I think making this difference explicit and declaring when I was making the switch helped my student follow the line of reasoning more tightly.
-But I believe these two modes of thinking also help understand why Computer Science is rightfully considered to be part of the Natural Sciences.&lt;/p&gt;
+<h1 id="problem-solving-mode-the-art-of-the-lemma">Problem Solving mode: the Art of the Lemma</h1>
 
-&lt;h1 id=&quot;problem-solving-mode-the-art-of-the-lemma&quot;&gt;Problem Solving mode: the Art of the Lemma&lt;/h1&gt;
+<p>A lot of results in Theoretical Computer Science rely on hard combinatorial insights. As a consequence, the depth of a result in TCS is often related to the difficulty of this combinatorial core of the argument. Some researchers refer to this core as the “meat” of a result.</p>
 
-&lt;p&gt;A lot of results in Theoretical Computer Science rely on hard combinatorial insights. As a consequence, the depth of a result in TCS is often related to the difficulty of this combinatorial core of the argument. Some researchers refer to this core as the “meat” of a result.&lt;/p&gt;
-
-&lt;p&gt;When trying to come up with this kind of results,
+<p>When trying to come up with this kind of results,
 or trying to understand them,
-the mindset one adopts is what I call the &lt;strong&gt;problem solving mode&lt;/strong&gt;,
+the mindset one adopts is what I call the <strong>problem solving mode</strong>,
 that is, your attention is directed to details of the mechanics of a formally well-defined problem, a “puzzle”.
 An instance of a puzzle could be
-    “How long can the minimal covering paths in a Petri net be?”.&lt;sup id=&quot;fnref:rackoff&quot;&gt;&lt;a href=&quot;#fn:rackoff&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+    “How long can the minimal covering paths in a Petri net be?”.<sup id="fnref:rackoff"><a href="#fn:rackoff" class="footnote" rel="footnote" role="doc-noteref">1</a></sup></p>
 
-&lt;p&gt;This mode of thinking is the main one used in engineering work:
+<p>This mode of thinking is the main one used in engineering work:
 you are presented with a complicated but circumscribed problem and apply some mathematical insight to provide a solution.
 In CS, the puzzles we face range from the very practical
 (“How do you sort an array as quickly as possible?”) 
 to the very abstract
 (“How do you reduce the halting problem to a problem in arithmetic?”).
 But at the core, they require a similar mindset to find a solution.
-I would call problem-solving the “Art of the Lemma”.&lt;/p&gt;
+I would call problem-solving the “Art of the Lemma”.</p>
 
-&lt;p&gt;Worthwhile puzzles are however never formulated in a vacuum:
+<p>Worthwhile puzzles are however never formulated in a vacuum:
 they arise as milestones in a wider conceptual framework that motivates their relevance and allows them to be defined in the first place.
-The activity of coming up with such a framework requires the use of what I call &lt;strong&gt;conceptual mode&lt;/strong&gt;.&lt;/p&gt;
+The activity of coming up with such a framework requires the use of what I call <strong>conceptual mode</strong>.</p>
 
-&lt;h1 id=&quot;conceptual-mode-the-art-of-the-definition&quot;&gt;Conceptual mode: the Art of the Definition&lt;/h1&gt;
+<h1 id="conceptual-mode-the-art-of-the-definition">Conceptual mode: the Art of the Definition</h1>
 
-&lt;p&gt;Problem solving mode is what makes many put CS and Engineering together in the same category.
-I would argue that CS as a whole, sets itself aside from pure Engineering because of its substantial use of what I call &lt;strong&gt;conceptual mode&lt;/strong&gt;.
+<p>Problem solving mode is what makes many put CS and Engineering together in the same category.
+I would argue that CS as a whole sets itself aside from pure Engineering because of its substantial use of what I call <strong>conceptual mode</strong>.
 This mode of thinking is characterised by the exploratory experimentation with some basic phenomenon that we are trying to understand. The conceptualisation process works by formulating rigorous models of the phenomenon at hand and putting these models to test.
 It heavily involves abstraction, formalisation and generalisation abilities. 
-The outcome of the process is a set of basic assumptions and definitions that would form the basis for a &lt;em&gt;language&lt;/em&gt; to express facts and properties regarding the phenomenon under study.
-I would call conceptualisation the “Art of the Definition”.&lt;/p&gt;
+The outcome of the process is a set of basic assumptions and definitions that would form the basis for a <em>language</em> to express facts and properties regarding the phenomenon under study.
+I would call conceptualisation the “Art of the Definition”.</p>
 
-&lt;p&gt;Problems that are solved by employing the conceptual mindset are typically not well-defined and ambiguous. Examples could be “What is behaviour?”&lt;sup id=&quot;fnref:beh&quot;&gt;&lt;a href=&quot;#fn:beh&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;2&lt;/a&gt;&lt;/sup&gt; or “What does it mean for an analysis to be sound?”.&lt;sup id=&quot;fnref:absint&quot;&gt;&lt;a href=&quot;#fn:absint&quot; class=&quot;footnote&quot; rel=&quot;footnote&quot; role=&quot;doc-noteref&quot;&gt;3&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+<p>Problems that are solved by employing the conceptual mindset are typically not well-defined and ambiguous. Examples could be “What is behaviour?”<sup id="fnref:beh"><a href="#fn:beh" class="footnote" rel="footnote" role="doc-noteref">2</a></sup> or “What does it mean for an analysis to be sound?”.<sup id="fnref:absint"><a href="#fn:absint" class="footnote" rel="footnote" role="doc-noteref">3</a></sup></p>
 
-&lt;p&gt;Big tech companies like Google or Facebook have interview processes set up to test the purely problem-solving abilities of candidates. Their reputation then does the rest: the problem solving aspect of CS is often over-emphasised and CS may be reduced to puzzle-solving from the perspective of an outsider.
-This makes sense if you consider that these companies are looking, most of the times, for Software Engineers. But in a University we aim at forming professionals that are prepared both technically &lt;em&gt;and&lt;/em&gt; culturally. Only a balance between the conceptual and problem solving aspects of our discipline can achieve this.&lt;/p&gt;
+<p>Big tech companies like Google or Facebook have interview processes set up to test the purely problem-solving abilities of candidates. Their reputation then does the rest: the problem solving aspect of CS is often over-emphasised and CS may be reduced to puzzle-solving from the perspective of an outsider.
+This makes sense if you consider that these companies are looking, most of the time, for Software Engineers. But in a University we aim at forming professionals that are prepared both technically <em>and</em> culturally. Only a balance between the conceptual and problem solving aspects of our discipline can achieve this.</p>
 
-&lt;h1 id=&quot;zen-in-the-art-of-research&quot;&gt;Zen in the Art of Research&lt;/h1&gt;
+<h1 id="zen-in-the-art-of-research">Zen in the Art of Research</h1>
 
-&lt;p&gt;The two modes are both absolutely essential in solving typical CS problems.
+<p>The two modes are both absolutely essential in solving typical CS problems.
 They are not competing but simply complementary.
 I find that making the switch between the two modes a conscious process,
-helps focusing on the important aspects of the problem and coming to a solution in a more enlightened way.&lt;/p&gt;
+helps focus on the important aspects of the problem and coming to a solution in a more enlightened way.</p>
 
-&lt;p&gt;Conceptualisation provides direction and a strong relation with the phenomenon under study, producing puzzles that are not meaningless tricks.
-Problem solving gives depth to conceptualisation, allowing non-obvious consequences to be drawn from the premises.&lt;/p&gt;
+<p>Conceptualisation provides direction and a strong relation with the phenomenon under study, producing puzzles that are not meaningless tricks.
+Problem solving gives depth to conceptualisation, allowing non-obvious consequences to be drawn from the premises.</p>
 
-&lt;p&gt;If I think of the state of mind when doing conceptual work, I am reminded of the very nice description of the process of shooting an arrow in the book “Zen in the art of archery”, by the philosopher Eugen Herrigel. Although the book has many limitations, I still appreciate the attempt of the author to communicate to a Western audience ideas grounded in assumptions so distant from ours. Anyway, the description of the state of mind when shooting an arrow resonates, I think, with what one frequently experiences when doing research. The almost obsessive search for the right shot done in the training, striving for a liberation from preconceived assumptions, or emotional attachments to a dead-end. Then the moment of enlightenment: The Definition flows finally in a shape that feels right. And lemmas start to fall into place.
+<p>If I think of the state of mind when doing conceptual work, I am reminded of the very nice description of the process of shooting an arrow in the book “Zen in the Art of Archery”, by the philosopher Eugen Herrigel. Although the book has many limitations, I still appreciate the attempt of the author to communicate to a Western audience ideas grounded in assumptions so distant from ours. Anyway, the description of the state of mind when shooting an arrow resonates, I think, with what one frequently experiences when doing research. The almost obsessive search for the right shot done in the training, striving for a liberation from preconceived assumptions, or emotional attachments to a dead-end. Then the moment of enlightenment: The Definition flows finally in a shape that feels right. And lemmas start to fall into place.
 The arrow leaves the bow and hits the target.
-Once The Definition has been produced, it may result completely obvious to the authors and even obvious to the readers. But this should not fool them: the path leading to its formulation was not obvious at all and to really appreciate its depth the reader must often go through the same path him/herself.&lt;/p&gt;
+Once The Definition has been produced, it may seem completely obvious to the authors and even obvious to the readers. But this should not fool them: the path leading to its formulation was not obvious at all and to really appreciate its depth the reader must often go through the same path him/herself.</p>
 
-&lt;h1 id=&quot;computer-science-is-a-science&quot;&gt;Computer Science is a Science&lt;/h1&gt;
+<h1 id="computer-science-is-a-science">Computer Science is a Science</h1>
 
-&lt;p&gt;One may argue that Theoretical Computer Science is actually a branch of Mathematics and as such is not related to the Natural world in the same way as Biology or Physics are. I disagree with this position: the subject matter of CS is &lt;em&gt;information&lt;/em&gt; and &lt;em&gt;computation&lt;/em&gt;. Both are essential aspects of natural phenomena: every time we witness a computation in the physical world we are putting the theories of CS to the test.
-In fact this can be traced back to the beginning of CS as a discipline, which was marked by two complementary discoveries: the conceptual framework of computable functions and the technical possibility of testing this framework with computers.&lt;/p&gt;
+<p>One may argue that Theoretical Computer Science is actually a branch of Mathematics and as such is not related to the Natural world in the same way as Biology or Physics are. I disagree with this position: the subject matter of CS is <em>information</em> and <em>computation</em>. Both are essential aspects of natural phenomena: every time we witness a computation in the physical world we are putting the theories of CS to the test.
+In fact this can be traced back to the beginning of CS as a discipline, which was marked by two complementary discoveries: the conceptual framework of computable functions and the technical possibility of testing this framework with computers.</p>
 
-&lt;p&gt;Pure problem solving is essentially Engineering.
+<p>Pure problem solving is essentially Engineering.
 Pure conceptual mode is Philosophy.
-Computer Science hits that sweet spot in between the two: it is the combination of the two modes that gives the discipline the relevance and depth of a Science.&lt;/p&gt;
+Computer Science hits that sweet spot in between the two: it is the combination of the two modes that gives the discipline the relevance and depth of a Science.</p>
 
-&lt;div class=&quot;footnotes&quot; role=&quot;doc-endnotes&quot;&gt;
-  &lt;ol&gt;
-    &lt;li id=&quot;fn:rackoff&quot;&gt;
-      &lt;p&gt;The answer is doubly-exponential in the size of the input, as proved in Rackoff’s lower-bound for Petri net coverability. &lt;a href=&quot;#fnref:rackoff&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
-    &lt;/li&gt;
-    &lt;li id=&quot;fn:beh&quot;&gt;
-      &lt;p&gt;In the course we answer this question by introducing Bisimulations. The general question of “What is the meaning of a program” led to the development of the field of Semantics. &lt;a href=&quot;#fnref:beh&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
-    &lt;/li&gt;
-    &lt;li id=&quot;fn:absint&quot;&gt;
-      &lt;p&gt;A compelling answer can be found in the Abstract Interpretation framework. &lt;a href=&quot;#fnref:absint&quot; class=&quot;reversefootnote&quot; role=&quot;doc-backlink&quot;&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;
-    &lt;/li&gt;
-  &lt;/ol&gt;
-&lt;/div&gt;
-</description>
-        <pubDate>Tue, 14 Feb 2017 00:00:00 +0000</pubDate>
-        <link>http://emanueledosualdo.com/blog/2017/why-computer-science-is-a-science.html</link>
-        <guid isPermaLink="true">http://emanueledosualdo.com/blog/2017/why-computer-science-is-a-science.html</guid>
-        
-        <category>science</category>
-        
-        
-      </item>
-    
-      <item>
-        <title>The art of the misspelling</title>
-        <description>&lt;p&gt;My name is Emanuele D’Osualdo.
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:rackoff">
+      <p>The answer is doubly-exponential in the size of the input, as proved in Rackoff’s upper bound for Petri net coverability. <a href="#fnref:rackoff" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:beh">
+      <p>In the course we answer this question by introducing Bisimulations. The general question of “What is the meaning of a program” led to the development of the field of Semantics. <a href="#fnref:beh" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+    <li id="fn:absint">
+      <p>A compelling answer can be found in the Abstract Interpretation framework. <a href="#fnref:absint" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>]]></content><author><name>Emanuele D&apos;Osualdo</name><email>emanuele.dosualdo@gmail.com</email></author><category term="science" /><summary type="html"><![CDATA[On the Art of the Lemma and of the Definition]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://emanueledosualdo.com/images/logo.png" /><media:content medium="image" url="https://emanueledosualdo.com/images/logo.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">The art of the misspelling</title><link href="https://emanueledosualdo.com/blog/2016/the-art-of-the-misspelling.html" rel="alternate" type="text/html" title="The art of the misspelling" /><published>2016-11-02T00:00:00+01:00</published><updated>2016-11-02T00:00:00+01:00</updated><id>https://emanueledosualdo.com/blog/2016/the-art-of-the-misspelling</id><content type="html" xml:base="https://emanueledosualdo.com/blog/2016/the-art-of-the-misspelling.html"><![CDATA[<p>My name is Emanuele D’Osualdo.
 I know what you are thinking, and I do not blame you.
-Actually, let me get this straight from the start:&lt;/p&gt;
+Actually, let me get this straight from the start:</p>
 
-&lt;blockquote&gt;
-  &lt;p&gt;I hereby forgive you, fully and pre-emptively,
-for misspelling or mispronouncing my name or surname.&lt;/p&gt;
-&lt;/blockquote&gt;
+<blockquote>
+  <p>I hereby forgive you, fully and pre-emptively,
+for misspelling or mispronouncing my name or surname.</p>
+</blockquote>
 
-&lt;p&gt;Yes, my name is long and complicated (although it has been pointed out to me that Polish names can be orders of magnitude more complicated),
-but in fact I am always amused from the strange misspellings I collected during the years.&lt;/p&gt;
+<p>Yes, my name is long and complicated (although it has been pointed out to me that Polish names can be orders of magnitude more complicated),
+but in fact I am always amused by the strange misspellings I collected over the years.</p>
 
-&lt;p&gt;Before going into that, if you are wondering about the pronunciation,
-here is my name pronounced correctly:&lt;/p&gt;
+<p>Before going into that, if you are wondering about the pronunciation,
+here is my name pronounced correctly:</p>
 
-&lt;audio src=&quot;/doc/name.mp3&quot; controls=&quot;controls&quot;&gt;
-  &lt;a href=&quot;/doc/name.mp3&quot; class=&quot;button&quot;&gt;
+<audio src="/doc/name.mp3" controls="controls">
+  <a href="/doc/name.mp3" class="button">
       Click here to play
-      &lt;i class=&quot;fa-solid fa-play&quot;&gt;&lt;/i&gt;
-  &lt;/a&gt;
-&lt;/audio&gt;
+      <i class="fa-solid fa-play"></i>
+  </a>
+</audio>
 
-&lt;h1 id=&quot;misspellings-of-dosualdo&quot;&gt;Misspellings of D’Osualdo&lt;/h1&gt;
+<h1 id="misspellings-of-dosualdo">Misspellings of D’Osualdo</h1>
 
-&lt;p&gt;My surname is weird even to Italian ears. Common misspellings include:&lt;/p&gt;
+<p>My surname is weird even to Italian ears. Common misspellings include:</p>
 
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;D’Osvaldo&lt;/strong&gt; (Osvaldo is an old-fashioned Italian name)&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;D’Osvualdo&lt;/strong&gt; (if you are not sure, put both)&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;D’Osvivaldo&lt;/strong&gt; (strangely reminiscent of Vivaldi)&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Gesualdo&lt;/strong&gt; (another Italian composer!)&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;D’Osulado&lt;/strong&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;d’odusldo&lt;/strong&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Dosualvo&lt;/strong&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Dosvalbo&lt;/strong&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;D’osnaldro&lt;/strong&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Dosvlaudo&lt;/strong&gt; — or something like this where it is clear that the one who typed it simply gave up after three letters&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;d’Osualdo&lt;/strong&gt; or just &lt;strong&gt;Osualdo&lt;/strong&gt; — I get this a lot in Germany, where they seem to interpret the “D’” as an optional decoration. Main drawback: I may be listed under “O” in alphabetic order!&lt;/li&gt;
-  &lt;li&gt;New entry: &lt;strong&gt;Dr. Oswaldo&lt;/strong&gt; — that’s how Germans tend to pronounce it.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;D’Oscualdo&lt;/strong&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;D Òsualdo&lt;/strong&gt; (the apostrophe became the accent modifier)&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Prof. D’Osoulo&lt;/strong&gt; — generated by an automatic translator from a correctly spelled email in German (go figure!).&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;D Osualod&lt;/strong&gt; — gave up right at the end&lt;/li&gt;
-&lt;/ul&gt;
+<ul>
+  <li><strong>D’Osvaldo</strong> (Osvaldo is an old-fashioned Italian name)</li>
+  <li><strong>D’Osvualdo</strong> (if you are not sure, put both)</li>
+  <li><strong>D’Osvivaldo</strong> (strangely reminiscent of Vivaldi)</li>
+  <li><strong>Gesualdo</strong> (another Italian composer!)</li>
+  <li><strong>D’Osulado</strong></li>
+  <li><strong>d’odusldo</strong></li>
+  <li><strong>Dosualvo</strong></li>
+  <li><strong>Dosvalbo</strong></li>
+  <li><strong>D’osnaldro</strong></li>
+  <li><strong>Dosvlaudo</strong> — or something like this where it is clear that the one who typed it simply gave up after three letters</li>
+  <li><strong>d’Osualdo</strong> or just <strong>Osualdo</strong> — I get this a lot in Germany, where they seem to interpret the “D’” as an optional decoration. Main drawback: I may be listed under “O” in alphabetic order!</li>
+  <li>New entry: <strong>Dr. Oswaldo</strong> — that’s how Germans tend to pronounce it.</li>
+  <li><strong>D’Oscualdo</strong></li>
+  <li><strong>D Òsualdo</strong> (the apostrophe became the accent modifier)</li>
+  <li><strong>Prof. D’Osoulo</strong> — generated by an automatic translator from a correctly spelled email in German (go figure!).</li>
+  <li><strong>D Osualod</strong> — gave up right at the end</li>
+</ul>
 
-&lt;h1 id=&quot;the-apostrophe&quot;&gt;The apostrophe&lt;/h1&gt;
+<h1 id="the-apostrophe">The apostrophe</h1>
 
-&lt;p&gt;A separate category of misspellings concerns the apostrophe:
+<p>A separate category of misspellings concerns the apostrophe:
 we are in 2016 and still computer systems systematically stumble when dealing with my surname.
 The apostrophe is to an online form
-what a mouse is to an elephant.&lt;/p&gt;
+what a mouse is to an elephant.</p>
 
-&lt;p&gt;&lt;img src=&quot;/images/posts/2016-11-02-the-art-of-the-misspelling/cyberman.gif&quot; /&gt;&lt;/p&gt;
+<p><img src="/images/posts/2016-11-02-the-art-of-the-misspelling/cyberman.gif" /></p>
 
-&lt;p class=&quot;centered&quot;&gt;&lt;img src=&quot;/images/posts/2016-11-02-the-art-of-the-misspelling/apostrophe.png&quot; /&gt;&lt;/p&gt;
+<p class="centered"><img src="/images/posts/2016-11-02-the-art-of-the-misspelling/apostrophe.png" /></p>
 
-&lt;p&gt;Sometimes it is simply rejected, sometimes the apostrophe gets removed with arbitrary fixes such as replacing it with a space or removing the character altogether.
+<p>Sometimes it is simply rejected, sometimes the apostrophe gets removed with arbitrary fixes such as replacing it with a space or removing the character altogether.
 And these are the good cases. In others it simply makes the system fail because of improper handling of user-provided data.
-Yes I am &lt;a href=&quot;http://xkcd.com/327/&quot;&gt;Little Bobby Tables&lt;/a&gt;!&lt;/p&gt;
+Yes I am <a href="https://xkcd.com/327/">Little Bobby Tables</a>!</p>
 
-&lt;p class=&quot;wide-image&quot;&gt;&lt;a href=&quot;http://xkcd.com/327/&quot;&gt;&lt;img src=&quot;http://imgs.xkcd.com/comics/exploits_of_a_mom.png&quot; alt=&quot;Exploits of a mom (xkcd.com)&quot; title=&quot;Exploits of a mom (xkcd.com)&quot; /&gt;&lt;/a&gt;
-&lt;a href=&quot;http://xkcd.com/327/&quot; class=&quot;credits&quot;&gt;xkcd.com&lt;/a&gt;&lt;/p&gt;
+<p class="wide-image"><a href="https://xkcd.com/327/"><img src="/images/posts/2016-11-02-the-art-of-the-misspelling/xkcd-327-exploits-of-a-mom.png" alt="Exploits of a mom (xkcd.com)" title="Exploits of a mom (xkcd.com, CC BY-NC 2.5)" /></a>
+<a href="https://xkcd.com/327/" class="credits">xkcd.com</a></p>
 
-&lt;p&gt;In fact it is the apostrophe in my surname that made me independently come up with my first SQL-injection exploit. Good times.&lt;/p&gt;
+<p>In fact it is the apostrophe in my surname that made me independently come up with my first SQL-injection exploit. Good times.</p>
 
-&lt;p&gt;In Germany the problem is aggravated by the fact that the German language uses the apostrophe very rarely, so people just use the acute accent symbol ` instead, which is more easily found on keyboards!&lt;/p&gt;
+<p>In Germany the problem is aggravated by the fact that the German language uses the apostrophe very rarely, so people just use the grave accent symbol ` instead, which is more easily found on keyboards!</p>
 
-&lt;p&gt;And then there’s my first name.&lt;/p&gt;
+<p>And then there’s my first name.</p>
 
-&lt;h1 id=&quot;the-curse-of-emmanuelle&quot;&gt;The curse of Emmanuelle&lt;/h1&gt;
+<h1 id="the-curse-of-emmanuelle">The curse of Emmanuelle</h1>
 
-&lt;p&gt;To make things worse, my first name, &lt;em&gt;Emanuele&lt;/em&gt;, lends itself to all sorts of ambiguities and misspellings.
+<p>To make things worse, my first name, <em>Emanuele</em>, lends itself to all sorts of ambiguities and misspellings.
 The list of similar, but distinct, names is long:
 Emmanuele, Emmanuelle, Emanuelle, Manuel, Manuele, Manuelle…
 To those you have to add the misspellings (once I got Emanuale).
-Pronunciation is a further issue: at best I get something that resembles &lt;em&gt;manual&lt;/em&gt;, at worst I get some irrecognisable mash of &lt;em&gt;m&lt;/em&gt;s, &lt;em&gt;n&lt;/em&gt;s and &lt;em&gt;l&lt;/em&gt;s.&lt;/p&gt;
+Pronunciation is a further issue: at best I get something that resembles <em>manual</em>, at worst I get some unrecognisable mash of <em>m</em>s, <em>n</em>s and <em>l</em>s.</p>
 
-&lt;p&gt;The funniest story around my first name comes from my Erasmus in Turkey.
+<p>The funniest story around my first name comes from my Erasmus in Turkey.
 I arrive in Istanbul and go to my hostel.
 They ask for my ID, start transcribing the data…when they stop at the name and start giggling.
 Ok, fine, it’s a strange name, whatever, just give me the keys of the room.
 After some rest, I go back to the reception and the guy starts giggling again after seeing me. Uh, ok, weird. I explore the surroundings, go back to the hostel. Now the receptionist is with a friend and as soon as I show up he says my name in a very refined attempt to signal to his friend that “This is the guy I told you about”. Ok, guy from the reception, I confront you: what’s so funny?!?
-«Well…you know…when I was little…there was this, uhm, “movie”, you know the ones that they play late at night…it was called &lt;em&gt;Emmanuelle&lt;/em&gt;. Every Turk knows it!»
-This is true, apparently “Emmanuelle” was a popular &lt;a href=&quot;https://en.wikipedia.org/wiki/Emmanuelle_(film)&quot;&gt;erotic movie from the seventies&lt;/a&gt;.
-Except:&lt;/p&gt;
+«Well…you know…when I was little…there was this, uhm, “movie”, you know the ones that they play late at night…it was called <em>Emmanuelle</em>. Every Turk knows it!»
+This is true, apparently “Emmanuelle” was a popular <a href="https://en.wikipedia.org/wiki/Emmanuelle_(film)">erotic movie from the seventies</a>.
+Except:</p>
 
-&lt;p class=&quot;centered&quot;&gt;THE MALE ITALIAN NAME EMANUELE&lt;br /&gt;
-IS &lt;strong&gt;NOT&lt;/strong&gt;&lt;br /&gt;
-THE FEMALE FRENCH NAME EMMANUELLE&lt;/p&gt;
+<p class="centered">THE MALE ITALIAN NAME EMANUELE<br />
+IS <strong>NOT</strong><br />
+THE FEMALE FRENCH NAME EMMANUELLE</p>
 
-&lt;p&gt;Beside the spelling and the different language,
+<p>Besides the spelling and the different language,
 the pronunciation is completely different.
 Of course to Turkish ears the two are indistinguishable.
-With obvious repercussions on my introductions:&lt;/p&gt;
+With obvious repercussions on my introductions:</p>
 
-&lt;p&gt;- «Hello I am Murat»&lt;br /&gt;
-- «Nice to meet you, I am…MANU»&lt;br /&gt;
-[Friend who knew me from before]&lt;br /&gt;
-- «“Manu”? No…tell him your full name!»&lt;br /&gt;
-[&lt;em&gt;nudge nudge, wink wink&lt;/em&gt;]&lt;/p&gt;
+<p>- «Hello I am Murat»<br />
+- «Nice to meet you, I am…MANU»<br />
+[Friend who knew me from before]<br />
+- «“Manu”? No…tell him your full name!»<br />
+[<em>nudge nudge, wink wink</em>]</p>
 
-&lt;p&gt;Yes, every time I introduced myself to a &lt;em&gt;male&lt;/em&gt; Turkish guy I got the giggles back!&lt;/p&gt;
+<p>Yes, every time I introduced myself to a <em>male</em> Turkish guy I got the giggles back!</p>
 
-&lt;!-- ## The worst list of nicknames on earth
+<!-- ## The worst list of nicknames on earth
 
 Although people used many nicknames for me in the past---Ema, Emanu, Lele, Dosu---the one that I commonly use is Manu.
-Feel free to use it! --&gt;
+Feel free to use it! -->]]></content><author><name>Emanuele D&apos;Osualdo</name><email>emanuele.dosualdo@gmail.com</email></author><category term="fun" /><summary type="html"><![CDATA[101 ways of getting my name wrong]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://emanueledosualdo.com/images/logo.png" /><media:content medium="image" url="https://emanueledosualdo.com/images/logo.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">What is that weird animation on my homepage?</title><link href="https://emanueledosualdo.com/explain-picalc.html" rel="alternate" type="text/html" title="What is that weird animation on my homepage?" /><published>2016-08-09T00:00:00+02:00</published><updated>2016-08-09T00:00:00+02:00</updated><id>https://emanueledosualdo.com/explain-picalc</id><content type="html" xml:base="https://emanueledosualdo.com/explain-picalc.html"><![CDATA[<p>So nice of you to ask! What you are looking at is an example of the systems we study in Concurrency Theory. In short, it is an example of a mathematical formalisation of a simple internet protocol; the aim of our research is to design algorithms that can prove properties of these kinds of models.</p>
 
-</description>
-        <pubDate>Wed, 02 Nov 2016 00:00:00 +0000</pubDate>
-        <link>http://emanueledosualdo.com/blog/2016/the-art-of-the-misspelling.html</link>
-        <guid isPermaLink="true">http://emanueledosualdo.com/blog/2016/the-art-of-the-misspelling.html</guid>
-        
-        <category>fun</category>
-        
-        
-      </item>
-    
-      <item>
-        <title>What is that weird animation on my homepage?</title>
-        <description>&lt;p&gt;So nice of you to ask! What you are looking at is an example of the systems we study in Concurrency Theory. In short, it is an example of a mathematical formalisation of a simple internet protocol; the aim of our research is to design algorithms that can prove properties of these kinds of models.&lt;/p&gt;
+<p>The simulation on the homepage is running a fixed program modelling a server/client system. The orange boxes are the clients, the blue ones are servers;
+the green boxes are messages to the server (dark) or to the clients (light).</p>
 
-&lt;p&gt;The simulation on the homepage is running a fixed program modelling a server/client system. The orange boxes are the clients, the blue ones are servers;
-the green boxes are messages to the server (dark) or to the clients (light).&lt;/p&gt;
-
-&lt;div class=&quot;large stargazer with-controls&quot; data-zoom=&quot;.5&quot; data-gravity=&quot;true&quot; data-play-on-load=&quot;true&quot;&gt;
-    &lt;script type=&quot;text/x-stargazer&quot;&gt;new s. (S[s] | new m.C[s,m] | new m.C[s,m] | new m.C[s,m])
+<div class="large stargazer with-controls" data-zoom=".5" data-gravity="true" data-play-on-load="true">
+    <script type="text/x-stargazer">new s. (S[s] | new m.C[s,m] | new m.C[s,m] | new m.C[s,m])
 | new s. (S[s] | new m.C[s,m] | new m.C[s,m])
 | new s. (S[s] | new m.C[s,m] )
 | new s. (S[s] | new m.C[s,m] | new m.C[s,m] | new m.C[s,m])
@@ -722,34 +593,21 @@ the green boxes are messages to the server (dark) or to the clients (light).&lt;
 S[s] := s(x).νd.( A[x,d] | S[s] )
 C[s, m] := τ.( Q[s,m] | C1[s,m])
 C1[s, m] := m(x).C[s, m]
-Q[s,m] := s&lt;m&gt;
-A[x,d] := x&lt;d&gt;
-    &lt;/script&gt;
-&lt;/div&gt;
+Q[s,m] := s<m>
+A[x,d] := x<d>
+    </script>
+</div>
 
-&lt;p&gt;More precisely, the displayed animation is a visual simulation of the evolution of a &lt;a href=&quot;https://en.wikipedia.org/wiki/%CE%A0-calculus&quot;&gt;π‑calculus&lt;/a&gt; program. The boxes are sequential processes, i.e. threads, and the dots are names, i.e. channels.&lt;/p&gt;
+<p>More precisely, the displayed animation is a visual simulation of the evolution of a <a href="https://en.wikipedia.org/wiki/%CE%A0-calculus">π‑calculus</a> program. The boxes are sequential processes, i.e. threads, and the dots are names, i.e. channels.</p>
 
-&lt;p&gt;You can try the simulator and experiment with the π‑calculus by clicking here:&lt;/p&gt;
+<p>You can try the simulator and experiment with the π‑calculus by clicking here:</p>
 
-&lt;p class=&quot;centered&quot;&gt;&lt;a href=&quot;http://stargazer.emanueledosualdo.com&quot; class=&quot;button primary&quot;&gt;&lt;i class=&quot;fa-solid fa-rocket&quot;&gt;&lt;/i&gt;Stargazer&lt;/a&gt;&lt;/p&gt;
+<p class="centered"><a href="http://stargazer.emanueledosualdo.com" class="button primary"><i class="fa-solid fa-rocket"></i>Stargazer</a></p>
 
-&lt;p&gt;I wrote the simulator in JavaScript and &lt;a href=&quot;https://d3js.org/&quot;&gt;D3.js&lt;/a&gt; to support my presentation on the contents of &lt;a href=&quot;/research/#thesis&quot;&gt;my Ph.D. thesis&lt;/a&gt;. The code evolved from a simple prototype and I am in the process of rewriting it completely.
-I hope you will enjoy it even if it is unfinished!&lt;/p&gt;
+<p>I wrote the simulator in JavaScript and <a href="https://d3js.org/">D3.js</a> to support my presentation on the contents of <a href="/research/#thesis">my Ph.D. thesis</a>. The code evolved from a simple prototype and I am in the process of rewriting it completely.
+I hope you will enjoy it even if it is unfinished!</p>
 
-&lt;blockquote class=&quot;note&quot;&gt;
-  &lt;p&gt;&lt;a href=&quot;/feed.xml&quot; class=&quot;button primary&quot;&gt;Subscribe&lt;/a&gt;
-If you’d like to know more, watch this space for an upcoming write-up about the π‑calculus&lt;/p&gt;
-&lt;/blockquote&gt;
-
-</description>
-        <pubDate>Tue, 09 Aug 2016 00:00:00 +0100</pubDate>
-        <link>http://emanueledosualdo.com/explain-picalc.html</link>
-        <guid isPermaLink="true">http://emanueledosualdo.com/explain-picalc.html</guid>
-        
-        <category>picalculus</category>
-        
-        
-      </item>
-    
-  </channel>
-</rss>
+<blockquote class="note">
+  <p><a href="/feed.xml" class="button primary">Subscribe</a>
+If you’d like to know more, watch this space for an upcoming write-up about the π‑calculus</p>
+</blockquote>]]></content><author><name>Emanuele D&apos;Osualdo</name><email>emanuele.dosualdo@gmail.com</email></author><category term="picalculus" /><summary type="html"><![CDATA[It is not as silly as it looks!]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://emanueledosualdo.com/images/logo.png" /><media:content medium="image" url="https://emanueledosualdo.com/images/logo.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

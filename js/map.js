@@ -5,7 +5,7 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
 
 L.marker([47.691233, 9.186552]).addTo(map)
     .bindPopup('<strong>University of Konstanz</strong>'+
-               '<p>Office Z&nbsp;918<br />Building Z, 78467 Konstanz<br />'+
+               '<p>Office PZ&nbsp;807<br />78457 Konstanz<br />'+
                '<a href="https://osm.org/go/0C3RhXP9?m=" title="Larger Map">Larger Map</a></p>')
     .openPopup();
 
