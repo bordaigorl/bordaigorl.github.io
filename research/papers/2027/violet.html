@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+
+<head>
+  <meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Violet: A Logical Framework for Information Security via Possibilistic Conditional Independence | Emanuele D’Osualdo</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Violet: A Logical Framework for Information Security via Possibilistic Conditional Independence" />
+<meta name="author" content="Emanuele D&#39;Osualdo" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="Abstract" />
+<meta name="twitter:description" property="og:description" content="Abstract" />
+<link rel="canonical" href="https://www.emanueledosualdo.com/research/papers/2027/violet.html" />
+<meta property="og:url" content="https://www.emanueledosualdo.com/research/papers/2027/violet.html" />
+<meta property="og:site_name" content="Emanuele D’Osualdo" />
+<meta property="og:image" content="https://www.emanueledosualdo.com/images/logo.png" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-13T00:00:00+01:00" />
+<meta property="article:modified_time" content="2026-12-13T00:00:00+01:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://www.emanueledosualdo.com/images/logo.png" />
+<meta name="twitter:title" content="Violet: A Logical Framework for Information Security via Possibilistic Conditional Independence" />
+<meta name="twitter:site" content="@bordaigorl" />
+<meta name="twitter:creator" content="@bordaigorl" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Emanuele D'Osualdo"},"dateModified":"2026-12-13T00:00:00+01:00","datePublished":"2026-12-13T00:00:00+01:00","description":"Abstract","headline":"Violet: A Logical Framework for Information Security via Possibilistic Conditional Independence","image":"https://www.emanueledosualdo.com/images/logo.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.emanueledosualdo.com/research/papers/2027/violet.html"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://www.emanueledosualdo.com/images/logo.png"},"name":"Emanuele D'Osualdo"},"url":"https://www.emanueledosualdo.com/research/papers/2027/violet.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+
+<link href="/style/fontawesome/css/fontawesome.min.css" rel="stylesheet" />
+<link href="/style/fontawesome/css/brands.min.css" rel="stylesheet" />
+<link href="/style/fontawesome/css/solid.min.css" rel="stylesheet" />
+<!-- <link href="/style/fontawesome/css/regular.min.css" rel="stylesheet" /> -->
+
+<link rel="stylesheet" href="/style/main.css">
+
+
+
+<link rel="icon" type="image/png" href="/images/favicon.png">
+
+<link type="application/atom+xml" rel="alternate" href="https://www.emanueledosualdo.com/feed.xml" title="Emanuele D&apos;Osualdo" />
+
+
+
+
+<script data-goatcounter="https://emanueledosualdo.goatcounter.com/count"
+        async src="/js/count.js"></script>
+
+
+
+</head>
+
+<body>
+
+   <div class="container">
+
+ 
+
+
+<header class="row">
+  <div class="name column">
+    <h1><a href="/" title="Home">Emanuele D'Osualdo</a></h1>
+    <h2>Researcher in Computer Science</h2>
+    <nav>
+      <div class="menu head" role="button" tabindex="0" aria-expanded="false" aria-label="Menu">
+        Research
+        <i class="fa-solid fa-bars fa-lg fa-pull-right"></i>
+      </div>
+      
+        <span class="nav-home"><a href="/">Home</a></span>
+      
+      
+        <span class="nav-item"><a href="/blog/">Blog</a></span>
+      
+        <span class="nav-item"><a href="/research/" class="active">Research</a></span>
+      
+        <span class="nav-item"><a href="/software/">Software</a></span>
+      
+        <span class="nav-item"><a href="/about/">About</a></span>
+      
+    </nav>
+  </div>
+  
+  <div class="logo column">
+    <a href="/" title="Go to home">
+    <svg class="logo" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 177.34 188.17" version="1.1"> <g stroke="#999" stroke-width="2"> <line y2="117.28" x2="72.081" y1="90.295" x1="115.04"/> <line y2="117.28" x2="72.081" y1="142.8" x1="121.65"/> <line y2="153.39" x2="171.74" y1="142.8" x1="121.65"/> <line y2="117.28" x2="72.081" y1="57.893" x1="75.387"/> <line y2="5.6" x2="79.838" y1="57.893" x1="75.387"/> <line y2="117.28" x2="72.081" y1="85.156" x1="31.827"/> <line y2="117.28" x2="72.081" y1="137.49" x1="20.961"/> <line y2="182.57" x2="5.6" y1="137.49" x1="20.961"/> <line y2="117.28" x2="72.081" y1="168.14" x1="52.729"/> <line y2="182.57" x2="5.6" y1="168.14" x1="52.729"/> </g> <g stroke="#fff" stroke-width="1.2px" fill="#5b7a8c"> <circle cy="117.28" cx="72.081" r="5"></circle> <circle cy="153.39" cx="171.74" r="5"></circle> <circle cy="5.6" cx="79.838" r="5"></circle> <circle cy="182.57" cx="5.6" r="5"></circle> </g> <rect transform="scale(-1,1)" height="12" width="18" y="136.8" x="-130.65" fill="#ff7f0e"></rect> <rect transform="scale(-1,1)" height="12" width="18" y="51.893" x="-84.387" fill="#ff7f0e"></rect> <rect transform="scale(-1,1)" height="12" width="18" y="84.295" x="-124.04" fill="#1f77b4"></rect> <rect transform="scale(-1,1)" height="12" width="18" y="79.156" x="-40.827" fill="#aec7e8"></rect> <rect transform="scale(-1,1)" height="12" width="18" y="131.49" x="-29.961" fill="#ffbb78"></rect> <rect transform="scale(-1,1)" height="12" width="18" y="162.14" x="-61.729" fill="#2ca02c"></rect> </svg>
+
+    </a>
+  </div>
+  
+</header>
+
+
+ <div class="spaced content row">
+  <div class="two-thirds main column post-content">
+
+    <article class="post">
+
+      <header class="meta">
+        
+        
+        <div class="venue"><span title="ACM SIGPLAN Symposium on Principles of Programming Languages">POPL</span> 2027</div>
+        <h1 class="title" itemprop="name headline">Violet: A Logical Framework for Information Security via Possibilistic Conditional Independence</h1>
+        <ul class="authors">
+        
+          
+          
+            <li class="author"><a href="#" title="Flavio Ascari - University of Pisa, Italy">F. Ascari</a></li>
+          
+        
+          
+          
+            <li class="author me">E. D'Osualdo</li>
+          
+        
+          
+          
+            <li class="author"><a href="https://people.mpi-sws.org/~dg/" title="Deepak Garg - MPI-SWS, Germany">D. Garg</a></li>
+          
+        
+          
+          
+            <li class="author"><a href="#" title="Ana Oliveira da Costa - IST Austria, Austria">A. Oliveira da Costa</a></li>
+          
+        
+        </ul>
+        <div class="paper links">
+          
+            <a href="https://arxiv.org/pdf/2611.37046" class="button primary"><i class="fa-solid fa-download"></i>Pdf</a>
+          
+          
+            <a href="https://arxiv.org/abs/2611.37046" class="button"><i class="fa-solid fa-file-lines red"></i>ArXiv</a>
+          
+          
+            
+          
+          
+          
+          
+          
+          
+            
+              <a href="https://doi.org/10.5281/zenodo.24364353" class="button"><i class="fa-solid fa-rocket brown"></i>Artifact</a>
+            
+          
+        </div>
+      </header>
+
+
+      <div class="content" itemprop="articleBody">
+        
+        <h1 id="abstract">Abstract</h1>
+
+<p>Language-based information flow control is varied by necessity: no single security notion fits every setting. Perfect security forbids all flow from secret to public, but real systems must release information in controlled ways, and the appropriate declassification policies depend on the application context. This diversity of definitions is matched by a proliferation of verification methods, from type systems and logical relations to bisimulations, relational program logics, and hyperlogics. Our thesis is that underneath this variety sits a single notion: Conditional independence between secret and public information. As a conditional version of Sutherland’s non-deducibility, conditional independence captures perfect security, generalizes cleanly to declassification, and applies uniformly to nondeterministic programs. We realize this potential by internalizing conditional independence in a modal separation logic, Violet. Reading the separating conjunction as independence and a partitioning modality as conditioning, Violet becomes at once a language for specifying security policies and a proof system for verifying programs against them. Because assertions are predicates over sets of states, reasoning stays unary in feel despite a relational target. From a small set of general-purpose rules over these connectives, we specify and verify perfect security and several declassification policies across deterministic and nondeterministic programs, and we recover a standard information flow type system as derived rules.</p>
+
+      </div>
+
+      
+      
+      
+      
+
+
+    </article>
+
+  </div>
+  <div class="one-third column post-sidebar">
+      <div class="navigation">
+        <a class="full-width secondary button" href="/research/papers/">
+          &lt; Back to all Papers</a>
+      </div>
+      <aside class="tags">
+  <h1>Tags</h1>
+  <ul class="tags">
+    
+    
+      <li><a href="/research/papers/#logics" class="tag">logics</a></li>
+    
+      <li><a href="/research/papers/#separation" class="tag">separation</a></li>
+    
+      <li><a href="/research/papers/#secrecy" class="tag">secrecy</a></li>
+    
+      <li><a href="/research/papers/#hyperproperties" class="tag">hyperproperties</a></li>
+    
+  </ul>
+</aside>
+      <aside class="share">
+    <h1>Share</h1>
+    <div class="buttons">
+        <a class="rss share button" href="/feed.xml" title="Subscribe via RSS" itemprop="RSS"><i class="fa-solid fa-rss"></i></a>
+        <a class="share button" href="https://twitter.com/intent/tweet?hashtags=logics,separation,secrecy,hyperproperties&amp;text=Violet:%20A%20Logical%20Framework%20for%20Information%20Security%20via%20Possibilistic%20Conditional%20Independence&amp;url=https://www.emanueledosualdo.com/research/papers/2027/violet.html" title="Share on Twitter" itemprop="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a class="share button" href="https://www.facebook.com/sharer/sharer.php?u=https://www.emanueledosualdo.com/research/papers/2027/violet.html" title="Share on Facebook" itemprop="Facebook"><i class="fa-brands fa-square-facebook"></i></a>
+    </div>
+</aside>
+      
+<aside class="related">
+  <h1>Related Papers</h1>
+  <ul class="post-links">
+    
+      
+      
+      <li><a href="/research/papers/2025/bluebell.html">Bluebell: An Alliance of Relational Lifting and Independence for Probabilistic Reasoning</a></li>
+    
+  </ul>
+</aside>
+
+  </div>
+</div>
+
+
+ <footer class="row">
+  <div class="column">
+    Copyright &copy; Emanuele D'Osualdo
+  </div>
+  <div class="column">
+    <span>
+      <a class="social icon button" title="GitHub" href="https://github.com/bordaigorl">
+        <i class="fa-brands fa-github" aria-hidden="true"></i></a>
+      <a class="social icon button" title="Twitter" href="https://twitter.com/bordaigorl">
+        <i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+      <a class="social icon button" title="LinkedIn" href="https://www.linkedin.com/in/edosualdo">
+        <i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+      <a class="social icon button" title="DBLP" href="https://dblp.org/pid/127/6548">
+        <img src="/images/dblp.png"></a>
+    </span>
+  </div>
+  <div class="column">
+    <a href="/policy.html">Privacy</a>
+    &bull;
+    <a href="/contact/">Contact</a>
+  </div>
+</footer>
+
+</div>
+
+  <script src="/js/site.js"></script>
+
+  
+
+</body>
+</html>
